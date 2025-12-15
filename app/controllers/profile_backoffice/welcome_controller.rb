@@ -1,4 +1,4 @@
-class ProfileBackoffice::WelcomeController < ApplicationController
+class ProfileBackoffice::WelcomeController < ProfilesBackofficeController
   def index
   end
 end

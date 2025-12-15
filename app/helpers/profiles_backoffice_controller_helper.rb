@@ -1,0 +1,2 @@
+module ProfilesBackofficeControllerHelper
+end
