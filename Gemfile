@@ -37,7 +37,13 @@ gem 'jbuilder', '~> 2.5'
 gem 'bootsnap', '>= 1.1.0', require: false
 
 gem 'devise'
+gem "responders"
 gem 'rails-i18n', '~> 5.1.0'
+
+gem "nokogiri", "1.10.10"
+gem "loofah", "2.19.1"
+gem "rails-html-sanitizer", "1.4.3"
+
 
 group :development, :test do
   # Call 'byebug' anywhere in the code to stop execution and get a debugger console
