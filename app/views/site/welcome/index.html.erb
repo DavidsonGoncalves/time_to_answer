@@ -1,2 +1,14 @@
 <h1>Site::Welcome#index</h1>
 <p>Find me in app/views/site/welcome/index.html.erb</p>
+
+<% if user_signed_in? %>
+<p> user login status: Logged in as <%= current_user.email %></p>
+<% else %>
+<p> user login status: Not logged in</p>
+<% end %>
+
+<% if admin_signed_in? %>
+<p> admin login status: Logged in as <%= current_admin.email %></p>
+<% else %>
+<p> admin login status: Not logged in</p>
+<% end %>
