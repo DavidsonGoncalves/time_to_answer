@@ -36,13 +36,14 @@ gem 'jbuilder', '~> 2.5'
 # Reduces boot times through caching; required in config/boot.rb
 gem 'bootsnap', '>= 1.1.0', require: false
 
+#external gems for the project
 gem 'devise'
 gem "responders"
 gem 'rails-i18n', '~> 5.1.0'
-
 gem "nokogiri", "1.10.10"
 gem "loofah", "2.19.1"
 gem "rails-html-sanitizer", "1.4.3"
+gem 'tty-spinner'
 
 
 group :development, :test do
