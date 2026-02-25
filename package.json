@@ -1,7 +1,16 @@
 {
   "name": "time_to_answer",
   "private": true,
-  "dependencies": {},
+  "dependencies": {
+    "bootstrap": "4.6.0",
+    "fastclick": "^1.0.6",
+    "font-awesome": "^4.6.3",
+    "jquery": "2.2.3",
+    "jquery-easing": "^0.0.1",
+    "malihu-custom-scrollbar-plugin": "^3.1.5",
+    "nprogress": "^0.2.0",
+    "popper.js": "1.16.1"
+  },
   "version": "1.0.0",
   "main": "index.js",
   "repository": "https://github.com/DavidsonGoncalves/time_to_answer.git",

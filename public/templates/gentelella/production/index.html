@@ -4,43 +4,39 @@
     <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
     <!-- Meta, title, CSS, favicons, etc. -->
     <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    
-    <!-- Security Headers -->
-    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://cdn.jsdelivr.net https://cdnjs.cloudflare.com; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://cdnjs.cloudflare.com https://fonts.googleapis.com; img-src 'self' data: https: blob:; font-src 'self' data: https://fonts.gstatic.com https://cdn.jsdelivr.net https://cdnjs.cloudflare.com; connect-src 'self' ws: wss: http://localhost:* https://api.example.com https://*.googleapis.com; frame-src 'self' https://www.youtube.com https://player.vimeo.com; media-src 'self' https: blob:; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests;">
-    <meta http-equiv="X-Content-Type-Options" content="nosniff">
-    <meta http-equiv="Referrer-Policy" content="strict-origin-when-cross-origin">
-    <meta http-equiv="Permissions-Policy" content="camera=(), microphone=(), geolocation=()">
-	<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
-	<link rel="icon" href="images/favicon-32x32.svg" type="image/svg+xml" sizes="32x32">
-	<link rel="icon" href="images/favicon-16x16.svg" type="image/svg+xml" sizes="16x16">
-	<link rel="icon" href="images/favicon.ico" type="image/x-icon">
+	<link rel="icon" href="images/favicon.ico" type="image/ico" />
+
+    <title>Gentelella Alela! | </title>
+
+    <!-- Bootstrap -->
+    <link href="../vendors/bootstrap/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link href="../vendors/font-awesome/css/font-awesome.min.css" rel="stylesheet">
+    <!-- NProgress -->
+    <link href="../vendors/nprogress/nprogress.css" rel="stylesheet">
+    <!-- iCheck -->
+    <link href="../vendors/iCheck/skins/flat/green.css" rel="stylesheet">
 	
-	<!-- Apple Touch Icon -->
-	<link rel="apple-touch-icon" href="images/apple-touch-icon.svg" sizes="180x180">
-	
-	<!-- Android/Chrome -->
-	<link rel="manifest" href="site.webmanifest">
-	
-	<!-- Theme colors -->
-	<meta name="theme-color" content="rgb(42, 63, 84)">
-	<meta name="msapplication-TileColor" content="rgb(42, 63, 84)">
+    <!-- bootstrap-progressbar -->
+    <link href="../vendors/bootstrap-progressbar/css/bootstrap-progressbar-3.3.4.min.css" rel="stylesheet">
+    <!-- JQVMap -->
+    <link href="../vendors/jqvmap/dist/jqvmap.min.css" rel="stylesheet"/>
+    <!-- bootstrap-daterangepicker -->
+    <link href="../vendors/bootstrap-daterangepicker/daterangepicker.css" rel="stylesheet">
 
-    <title>Dashboard 1 - Gentelella</title>
-
-
-
-    <!-- Vite Entry Point - will bundle all styles -->
-    <script type="module" src="/src/main-minimal.js"></script>
+    <!-- Custom Theme Style -->
+    <link href="../build/css/custom.min.css" rel="stylesheet">
   </head>
 
-  <body class="nav-md page-index">
+  <body class="nav-md">
     <div class="container body">
       <div class="main_container">
-        <aside class="col-md-3 left_col" aria-label="Sidebar navigation">
+        <div class="col-md-3 left_col">
           <div class="left_col scroll-view">
-            <div class="navbar nav_title border-0">
-              <a href="index.html" class="site_title"><img src="images/logo.svg" alt="Gentelella Alela!" class="logo-full logo-main" loading="lazy"><img src="images/logo-icon.svg" alt="Gentelella" class="logo-icon" loading="lazy"></a>
+            <div class="navbar nav_title" style="border: 0;">
+              <a href="index.html" class="site_title"><i class="fa fa-paw"></i> <span>Gentelella Alela!</span></a>
             </div>
 
             <div class="clearfix"></div>
@@ -48,11 +44,11 @@
             <!-- menu profile quick info -->
             <div class="profile clearfix">
               <div class="profile_pic">
-                <img src="images/img.jpg" alt="User profile photo" class="img-circle profile_img" loading="lazy">
+                <img src="images/img.jpg" alt="..." class="img-circle profile_img">
               </div>
               <div class="profile_info">
                 <span>Welcome,</span>
-                <h4>John Doe</h4>
+                <h2>John Doe</h2>
               </div>
             </div>
             <!-- /menu profile quick info -->
@@ -64,15 +60,14 @@
               <div class="menu_section">
                 <h3>General</h3>
                 <ul class="nav side-menu">
-                  <li><a href="https://dashboardpack.com/?utm_source=gentelella&utm_medium=sidebar&utm_campaign=premium" target="_blank"><i class="bi bi-stars"></i> Go Pro <span class="badge bg-warning">Pro</span></a></li>
-                  <li><a><i class="bi bi-house"></i> Home <span class="bi bi-chevron-down"></span></a>
+                  <li><a><i class="fa fa-home"></i> Home <span class="fa fa-chevron-down"></span></a>
                     <ul class="nav child_menu">
-                      <li><a href="index.html">Dashboard 1</a></li>
-                      <li><a href="index2.html">Dashboard 2</a></li>
-                      <li><a href="index3.html">Dashboard 3</a></li>
-                      <li><a href="index4.html">Dashboard 4</a></li>
+                      <li><a href="index.html">Dashboard</a></li>
+                      <li><a href="index2.html">Dashboard2</a></li>
+                      <li><a href="index3.html">Dashboard3</a></li>
                     </ul>
-                  <li><a><i class="bi bi-pencil-square"></i> Forms <span class="bi bi-chevron-down"></span></a>
+                  </li>
+                  <li><a><i class="fa fa-edit"></i> Forms <span class="fa fa-chevron-down"></span></a>
                     <ul class="nav child_menu">
                       <li><a href="form.html">General Form</a></li>
                       <li><a href="form_advanced.html">Advanced Components</a></li>
@@ -81,39 +76,47 @@
                       <li><a href="form_upload.html">Form Upload</a></li>
                       <li><a href="form_buttons.html">Form Buttons</a></li>
                     </ul>
-                  <li><a><i class="bi bi-display"></i> UI Elements <span class="badge bg-danger">Hot</span> <span class="bi bi-chevron-down"></span></a>
+                  </li>
+                  <li><a><i class="fa fa-desktop"></i> UI Elements <span class="fa fa-chevron-down"></span></a>
                     <ul class="nav child_menu">
                       <li><a href="general_elements.html">General Elements</a></li>
                       <li><a href="media_gallery.html">Media Gallery</a></li>
                       <li><a href="typography.html">Typography</a></li>
                       <li><a href="icons.html">Icons</a></li>
+                      <li><a href="glyphicons.html">Glyphicons</a></li>
                       <li><a href="widgets.html">Widgets</a></li>
                       <li><a href="invoice.html">Invoice</a></li>
                       <li><a href="inbox.html">Inbox</a></li>
                       <li><a href="calendar.html">Calendar</a></li>
                     </ul>
-                  <li><a><i class="bi bi-table"></i> Tables <span class="bi bi-chevron-down"></span></a>
+                  </li>
+                  <li><a><i class="fa fa-table"></i> Tables <span class="fa fa-chevron-down"></span></a>
                     <ul class="nav child_menu">
                       <li><a href="tables.html">Tables</a></li>
                       <li><a href="tables_dynamic.html">Table Dynamic</a></li>
                     </ul>
-                  <li><a><i class="bi bi-bar-chart"></i> Data Presentation <span class="badge bg-success">New</span> <span class="bi bi-chevron-down"></span></a>
+                  </li>
+                  <li><a><i class="fa fa-bar-chart-o"></i> Data Presentation <span class="fa fa-chevron-down"></span></a>
                     <ul class="nav child_menu">
-                      <li><a href="chartjs.html">Chart.js</a></li>
-                      <li><a href="echarts.html">ECharts <span class="badge bg-info">Updated</span></a></li>
+                      <li><a href="chartjs.html">Chart JS</a></li>
+                      <li><a href="chartjs2.html">Chart JS2</a></li>
+                      <li><a href="morisjs.html">Moris JS</a></li>
+                      <li><a href="echarts.html">ECharts</a></li>
                       <li><a href="other_charts.html">Other Charts</a></li>
                     </ul>
-                  <li><a><i class="bi bi-layout-split"></i>Layouts <span class="bi bi-chevron-down"></span></a>
+                  </li>
+                  <li><a><i class="fa fa-clone"></i>Layouts <span class="fa fa-chevron-down"></span></a>
                     <ul class="nav child_menu">
                       <li><a href="fixed_sidebar.html">Fixed Sidebar</a></li>
                       <li><a href="fixed_footer.html">Fixed Footer</a></li>
                     </ul>
+                  </li>
                 </ul>
               </div>
               <div class="menu_section">
                 <h3>Live On</h3>
                 <ul class="nav side-menu">
-                  <li><a><i class="bi bi-file-earmark-text"></i> Additional Pages <span class="bi bi-chevron-down"></span></a>
+                  <li><a><i class="fa fa-bug"></i> Additional Pages <span class="fa fa-chevron-down"></span></a>
                     <ul class="nav child_menu">
                       <li><a href="e_commerce.html">E-commerce</a></li>
                       <li><a href="projects.html">Projects</a></li>
@@ -121,7 +124,8 @@
                       <li><a href="contacts.html">Contacts</a></li>
                       <li><a href="profile.html">Profile</a></li>
                     </ul>
-                  <li><a><i class="bi bi-window-stack"></i> Extras <span class="bi bi-chevron-down"></span></a>
+                  </li>
+                  <li><a><i class="fa fa-windows"></i> Extras <span class="fa fa-chevron-down"></span></a>
                     <ul class="nav child_menu">
                       <li><a href="page_403.html">403 Error</a></li>
                       <li><a href="page_404.html">404 Error</a></li>
@@ -130,18 +134,25 @@
                       <li><a href="login.html">Login Page</a></li>
                       <li><a href="pricing_tables.html">Pricing Tables</a></li>
                     </ul>
-                  <li><a><i class="bi bi-diagram-3"></i> Multilevel Menu <span class="bi bi-chevron-down"></span></a>
+                  </li>
+                  <li><a><i class="fa fa-sitemap"></i> Multilevel Menu <span class="fa fa-chevron-down"></span></a>
                     <ul class="nav child_menu">
-                        <li><a href="#level1_1">Level One</a></li>
-                        <li><a>Level One<span class="bi bi-chevron-down"></span></a>
+                        <li><a href="#level1_1">Level One</a>
+                        <li><a>Level One<span class="fa fa-chevron-down"></span></a>
                           <ul class="nav child_menu">
                             <li class="sub_menu"><a href="level2.html">Level Two</a>
+                            </li>
                             <li><a href="#level2_1">Level Two</a>
+                            </li>
                             <li><a href="#level2_2">Level Two</a>
+                            </li>
                           </ul>
-                        <li><a href="#level1_2">Level One</a></li>
+                        </li>
+                        <li><a href="#level1_2">Level One</a>
+                        </li>
                     </ul>
-                  <li><a href="landing.html"><i class="bi bi-laptop"></i> Landing Page <span class="badge bg-info">Updated</span></a></li>
+                  </li>                  
+                  <li><a href="javascript:void(0)"><i class="fa fa-laptop"></i> Landing Page <span class="label label-success pull-right">Coming Soon</span></a></li>
                 </ul>
               </div>
 
@@ -150,17 +161,17 @@
 
             <!-- /menu footer buttons -->
             <div class="sidebar-footer hidden-small">
-              <a data-bs-toggle="tooltip" data-bs-placement="top" title="Settings">
-                <span class="fas fa-cog" aria-hidden="true"></span>
+              <a data-toggle="tooltip" data-placement="top" title="Settings">
+                <span class="glyphicon glyphicon-cog" aria-hidden="true"></span>
               </a>
-              <a data-bs-toggle="tooltip" data-bs-placement="top" title="FullScreen">
-                <span class="fas fa-expand" aria-hidden="true"></span>
+              <a data-toggle="tooltip" data-placement="top" title="FullScreen">
+                <span class="glyphicon glyphicon-fullscreen" aria-hidden="true"></span>
               </a>
-              <a data-bs-toggle="tooltip" data-bs-placement="top" title="Lock">
-                <span class="fas fa-eye-slash" aria-hidden="true"></span>
+              <a data-toggle="tooltip" data-placement="top" title="Lock">
+                <span class="glyphicon glyphicon-eye-close" aria-hidden="true"></span>
               </a>
-              <a data-bs-toggle="tooltip" data-bs-placement="top" title="Logout" href="login.html">
-                <span class="fas fa-power-off" aria-hidden="true"></span>
+              <a data-toggle="tooltip" data-placement="top" title="Logout" href="login.html">
+                <span class="glyphicon glyphicon-off" aria-hidden="true"></span>
               </a>
             </div>
             <!-- /menu footer buttons -->
@@ -169,20 +180,39 @@
 
         <!-- top navigation -->
         <div class="top_nav">
-          <div class="nav_menu d-flex align-items-center justify-content-between">
+          <div class="nav_menu">
+            <nav>
               <div class="nav toggle">
-                <a id="menu_toggle"><i class="fas fa-bars"></i></a>
+                <a id="menu_toggle"><i class="fa fa-bars"></i></a>
               </div>
-              <nav class="nav navbar-nav ms-auto">
-              <ul class="navbar-right d-flex align-items-center gap-3 pe-3">
-                <li class="nav-item dropdown">
-                  <a href="#" role="button" class="dropdown-toggle info-number" id="navbarDropdown1" data-bs-toggle="dropdown" aria-expanded="false">
-                    <i class="fas fa-envelope"></i>
+
+              <ul class="nav navbar-nav navbar-right">
+                <li class="">
+                  <a href="javascript:;" class="user-profile dropdown-toggle" data-toggle="dropdown" aria-expanded="false">
+                    <img src="images/img.jpg" alt="">John Doe
+                    <span class=" fa fa-angle-down"></span>
+                  </a>
+                  <ul class="dropdown-menu dropdown-usermenu pull-right">
+                    <li><a href="javascript:;"> Profile</a></li>
+                    <li>
+                      <a href="javascript:;">
+                        <span class="badge bg-red pull-right">50%</span>
+                        <span>Settings</span>
+                      </a>
+                    </li>
+                    <li><a href="javascript:;">Help</a></li>
+                    <li><a href="login.html"><i class="fa fa-sign-out pull-right"></i> Log Out</a></li>
+                  </ul>
+                </li>
+
+                <li role="presentation" class="dropdown">
+                  <a href="javascript:;" class="dropdown-toggle info-number" data-toggle="dropdown" aria-expanded="false">
+                    <i class="fa fa-envelope-o"></i>
                     <span class="badge bg-green">6</span>
                   </a>
-                  <ul class="dropdown-menu dropdown-menu-end list-unstyled msg_list dropdown-menu-lg" role="menu" aria-labelledby="navbarDropdown1">
-                    <li class="nav-item">
-                      <a class="dropdown-item">
+                  <ul id="menu1" class="dropdown-menu list-unstyled msg_list" role="menu">
+                    <li>
+                      <a>
                         <span class="image"><img src="images/img.jpg" alt="Profile Image" /></span>
                         <span>
                           <span>John Smith</span>
@@ -193,8 +223,8 @@
                         </span>
                       </a>
                     </li>
-                    <li class="nav-item">
-                      <a class="dropdown-item">
+                    <li>
+                      <a>
                         <span class="image"><img src="images/img.jpg" alt="Profile Image" /></span>
                         <span>
                           <span>John Smith</span>
@@ -205,8 +235,8 @@
                         </span>
                       </a>
                     </li>
-                    <li class="nav-item">
-                      <a class="dropdown-item">
+                    <li>
+                      <a>
                         <span class="image"><img src="images/img.jpg" alt="Profile Image" /></span>
                         <span>
                           <span>John Smith</span>
@@ -217,8 +247,8 @@
                         </span>
                       </a>
                     </li>
-                    <li class="nav-item">
-                      <a class="dropdown-item">
+                    <li>
+                      <a>
                         <span class="image"><img src="images/img.jpg" alt="Profile Image" /></span>
                         <span>
                           <span>John Smith</span>
@@ -229,29 +259,15 @@
                         </span>
                       </a>
                     </li>
-                    <li class="nav-item">
+                    <li>
                       <div class="text-center">
-                        <a class="dropdown-item">
+                        <a>
                           <strong>See All Alerts</strong>
-                          <i class="fas fa-angle-right"></i>
+                          <i class="fa fa-angle-right"></i>
                         </a>
                       </div>
                     </li>
                   </ul>
-                </li>
-                <li class="nav-item dropdown">
-                  <a href="#" role="button" class="user-profile dropdown-toggle" aria-haspopup="true" id="navbarDropdown" data-bs-toggle="dropdown" aria-expanded="false">
-                    <img src="images/img.jpg" alt="">John Doe
-                  </a>
-                  <div class="dropdown-menu dropdown-menu-end dropdown-usermenu dropdown-menu-sm" aria-labelledby="navbarDropdown">
-                    <a class="dropdown-item" href="#" role="button">Profile</a>
-                    <a class="dropdown-item" href="#" role="button">
-                      <span class="badge bg-red float-end">50%</span>
-                      <span>Settings</span>
-                    </a>
-                    <a class="dropdown-item" href="#" role="button">Help</a>
-                    <a class="dropdown-item" href="login.html"><i class="fas fa-sign-out-alt float-end"></i> Log Out</a>
-                  </div>
                 </li>
               </ul>
             </nav>
@@ -260,145 +276,44 @@
         <!-- /top navigation -->
 
         <!-- page content -->
-        <main class="right_col" role="main" aria-label="Main content">
+        <div class="right_col" role="main">
           <!-- top tiles -->
-          <div class="row gy-4 mb-4">
-            <div class="col-xl-2 col-md-4 col-sm-6">
-                <div class="card shadow-sm h-100">
-                    <div class="card-body">
-                        <div class="d-flex align-items-center">
-                            <div class="flex-shrink-0 me-3">
-                                <div class="bg-primary text-white rounded-circle d-flex align-items-center justify-content-center avatar-lg">
-                                    <i class="fas fa-users fs-4"></i>
-                                </div>
-                            </div>
-                            <div class="flex-grow-1">
-                                <h6 class="text-muted text-uppercase mb-1 small">Total Users</h6>
-                                <h4 class="mb-0">2,500</h4>
-                            </div>
-                        </div>
-                        <div class="mt-2 pt-2 border-top">
-                            <small class="text-success me-1"><i class="fas fa-arrow-up"></i> 4%</small>
-                            <small class="text-muted">From last Week</small>
-                        </div>
-                    </div>
-                </div>
+          <div class="row tile_count">
+            <div class="col-md-2 col-sm-4 col-xs-6 tile_stats_count">
+              <span class="count_top"><i class="fa fa-user"></i> Total Users</span>
+              <div class="count">2500</div>
+              <span class="count_bottom"><i class="green">4% </i> From last Week</span>
             </div>
-
-            <div class="col-xl-2 col-md-4 col-sm-6">
-                <div class="card shadow-sm h-100">
-                    <div class="card-body">
-                        <div class="d-flex align-items-center">
-                            <div class="flex-shrink-0 me-3">
-                                <div class="bg-info text-white rounded-circle d-flex align-items-center justify-content-center avatar-lg">
-                                    <i class="fas fa-clock fs-4"></i>
-                                </div>
-                            </div>
-                            <div class="flex-grow-1">
-                                <h6 class="text-muted text-uppercase mb-1 small">Average Time</h6>
-                                <h4 class="mb-0">123.5<small>min</small></h4>
-                            </div>
-                        </div>
-                        <div class="mt-2 pt-2 border-top">
-                            <small class="text-info me-1"><i class="fas fa-arrow-up"></i> 2%</small>
-                            <small class="text-muted">From last Week</small>
-                        </div>
-                    </div>
-                </div>
+            <div class="col-md-2 col-sm-4 col-xs-6 tile_stats_count">
+              <span class="count_top"><i class="fa fa-clock-o"></i> Average Time</span>
+              <div class="count">123.50</div>
+              <span class="count_bottom"><i class="green"><i class="fa fa-sort-asc"></i>3% </i> From last Week</span>
             </div>
-
-            <div class="col-xl-2 col-md-4 col-sm-6">
-                <div class="card shadow-sm h-100">
-                    <div class="card-body">
-                        <div class="d-flex align-items-center">
-                            <div class="flex-shrink-0 me-3">
-                                <div class="bg-warning text-white rounded-circle d-flex align-items-center justify-content-center avatar-lg">
-                                    <i class="fas fa-shopping-cart fs-4"></i>
-                                </div>
-                            </div>
-                            <div class="flex-grow-1">
-                                <h6 class="text-muted text-uppercase mb-1 small">Total Orders</h6>
-                                <h4 class="mb-0">1,240</h4>
-                            </div>
-                        </div>
-                        <div class="mt-2 pt-2 border-top">
-                            <small class="text-success me-1"><i class="fas fa-arrow-up"></i> 15%</small>
-                            <small class="text-muted">From last Week</small>
-                        </div>
-                    </div>
-                </div>
+            <div class="col-md-2 col-sm-4 col-xs-6 tile_stats_count">
+              <span class="count_top"><i class="fa fa-user"></i> Total Males</span>
+              <div class="count green">2,500</div>
+              <span class="count_bottom"><i class="green"><i class="fa fa-sort-asc"></i>34% </i> From last Week</span>
             </div>
-
-            <div class="col-xl-2 col-md-4 col-sm-6">
-                <div class="card shadow-sm h-100">
-                    <div class="card-body">
-                        <div class="d-flex align-items-center">
-                            <div class="flex-shrink-0 me-3">
-                                <div class="bg-success text-white rounded-circle d-flex align-items-center justify-content-center avatar-lg">
-                                    <i class="fas fa-dollar-sign fs-4"></i>
-                                </div>
-                            </div>
-                            <div class="flex-grow-1">
-                                <h6 class="text-muted text-uppercase mb-1 small">Total Revenue</h6>
-                                <h4 class="mb-0">$24,567</h4>
-                            </div>
-                        </div>
-                        <div class="mt-2 pt-2 border-top">
-                            <small class="text-success me-1"><i class="fas fa-arrow-up"></i> 8%</small>
-                            <small class="text-muted">From last Week</small>
-                        </div>
-                    </div>
-                </div>
+            <div class="col-md-2 col-sm-4 col-xs-6 tile_stats_count">
+              <span class="count_top"><i class="fa fa-user"></i> Total Females</span>
+              <div class="count">4,567</div>
+              <span class="count_bottom"><i class="red"><i class="fa fa-sort-desc"></i>12% </i> From last Week</span>
             </div>
-
-            <div class="col-xl-2 col-md-4 col-sm-6">
-                <div class="card shadow-sm h-100">
-                    <div class="card-body">
-                        <div class="d-flex align-items-center">
-                            <div class="flex-shrink-0 me-3">
-                                <div class="bg-secondary text-white rounded-circle d-flex align-items-center justify-content-center avatar-lg">
-                                    <i class="fas fa-chart-line fs-4"></i>
-                                </div>
-                            </div>
-                            <div class="flex-grow-1">
-                                <h6 class="text-muted text-uppercase mb-1 small">Conversions</h6>
-                                <h4 class="mb-0">2,315</h4>
-                            </div>
-                        </div>
-                        <div class="mt-2 pt-2 border-top">
-                            <small class="text-success me-1"><i class="fas fa-arrow-up"></i> 12%</small>
-                            <small class="text-muted">From last Week</small>
-                        </div>
-                    </div>
-                </div>
+            <div class="col-md-2 col-sm-4 col-xs-6 tile_stats_count">
+              <span class="count_top"><i class="fa fa-user"></i> Total Collections</span>
+              <div class="count">2,315</div>
+              <span class="count_bottom"><i class="green"><i class="fa fa-sort-asc"></i>34% </i> From last Week</span>
             </div>
-
-            <div class="col-xl-2 col-md-4 col-sm-6">
-                <div class="card shadow-sm h-100">
-                    <div class="card-body">
-                        <div class="d-flex align-items-center">
-                            <div class="flex-shrink-0 me-3">
-                                <div class="bg-teal text-white rounded-circle d-flex align-items-center justify-content-center avatar-lg" style="background-color: #1ABC9C !important;">
-                                    <i class="fas fa-eye fs-4"></i>
-                                </div>
-                            </div>
-                            <div class="flex-grow-1">
-                                <h6 class="text-muted text-uppercase mb-1 small">Page Views</h6>
-                                <h4 class="mb-0">47,325</h4>
-                            </div>
-                        </div>
-                        <div class="mt-2 pt-2 border-top">
-                            <small class="text-success me-1"><i class="fas fa-arrow-up"></i> 18%</small>
-                            <small class="text-muted">From last Week</small>
-                        </div>
-                    </div>
-                </div>
+            <div class="col-md-2 col-sm-4 col-xs-6 tile_stats_count">
+              <span class="count_top"><i class="fa fa-user"></i> Total Connections</span>
+              <div class="count">7,325</div>
+              <span class="count_bottom"><i class="green"><i class="fa fa-sort-asc"></i>34% </i> From last Week</span>
             </div>
           </div>
           <!-- /top tiles -->
 
           <div class="row">
-            <div class="col-md-12 col-sm-12">
+            <div class="col-md-12 col-sm-12 col-xs-12">
               <div class="dashboard_graph">
 
                 <div class="row x_title">
@@ -406,66 +321,54 @@
                     <h3>Network Activities <small>Graph title sub-title</small></h3>
                   </div>
                   <div class="col-md-6">
-                    <div class="filter d-flex align-items-center gap-2">
-                      <div class="input-group" id="startDatePicker" data-td-target-input="nearest" data-td-target-toggle="nearest" style="max-width: 160px;">
-                        <input type="text" class="form-control" id="startDateInput" data-td-target="#startDatePicker" placeholder="Start date" readonly />
-                        <span class="input-group-text" data-td-target="#startDatePicker" data-td-toggle="datetimepicker">
-                          <i class="fas fa-calendar"></i>
-                        </span>
-                      </div>
-                      <span class="mx-1">to</span>
-                      <div class="input-group" id="endDatePicker" data-td-target-input="nearest" data-td-target-toggle="nearest" style="max-width: 160px;">
-                        <input type="text" class="form-control" id="endDateInput" data-td-target="#endDatePicker" placeholder="End date" readonly />
-                        <span class="input-group-text" data-td-target="#endDatePicker" data-td-toggle="datetimepicker">
-                          <i class="fas fa-calendar"></i>
-                        </span>
-                      </div>
-    
+                    <div id="reportrange" class="pull-right" style="background: #fff; cursor: pointer; padding: 5px 10px; border: 1px solid #ccc">
+                      <i class="glyphicon glyphicon-calendar fa fa-calendar"></i>
+                      <span>December 30, 2014 - January 28, 2015</span> <b class="caret"></b>
                     </div>
                   </div>
                 </div>
 
-                <div class="col-md-9 col-sm-9">
+                <div class="col-md-9 col-sm-9 col-xs-12">
                   <div id="chart_plot_01" class="demo-placeholder"></div>
                 </div>
-                <div class="col-md-3 col-sm-3 bg-white">
+                <div class="col-md-3 col-sm-3 col-xs-12 bg-white">
                   <div class="x_title">
-                    <h4>Top Campaign Performance</h4>
+                    <h2>Top Campaign Performance</h2>
                     <div class="clearfix"></div>
                   </div>
 
-                  <div class="col-md-12 col-sm-12">
+                  <div class="col-md-12 col-sm-12 col-xs-6">
                     <div>
                       <p>Facebook Campaign</p>
                       <div class="">
-                        <div class="progress progress_sm">
-                          <div class="progress-bar bg-green" role="progressbar" data-transitiongoal="80" style="width: 80%;"></div>
+                        <div class="progress progress_sm" style="width: 76%;">
+                          <div class="progress-bar bg-green" role="progressbar" data-transitiongoal="80"></div>
                         </div>
                       </div>
                     </div>
                     <div>
                       <p>Twitter Campaign</p>
                       <div class="">
-                        <div class="progress progress_sm">
-                          <div class="progress-bar bg-green" role="progressbar" data-transitiongoal="60" style="width: 60%;"></div>
+                        <div class="progress progress_sm" style="width: 76%;">
+                          <div class="progress-bar bg-green" role="progressbar" data-transitiongoal="60"></div>
                         </div>
                       </div>
                     </div>
                   </div>
-                  <div class="col-md-12 col-sm-12">
+                  <div class="col-md-12 col-sm-12 col-xs-6">
                     <div>
                       <p>Conventional Media</p>
                       <div class="">
-                        <div class="progress progress_sm">
-                          <div class="progress-bar bg-green" role="progressbar" data-transitiongoal="40" style="width: 40%;"></div>
+                        <div class="progress progress_sm" style="width: 76%;">
+                          <div class="progress-bar bg-green" role="progressbar" data-transitiongoal="40"></div>
                         </div>
                       </div>
                     </div>
                     <div>
                       <p>Bill boards</p>
                       <div class="">
-                        <div class="progress progress_sm">
-                          <div class="progress-bar bg-green" role="progressbar" data-transitiongoal="50" style="width: 50%;"></div>
+                        <div class="progress progress_sm" style="width: 76%;">
+                          <div class="progress-bar bg-green" role="progressbar" data-transitiongoal="50"></div>
                         </div>
                       </div>
                     </div>
@@ -478,26 +381,34 @@
             </div>
 
           </div>
+          <br />
 
           <div class="row">
-            <div class="col-md-4 col-sm-4">
+
+
+            <div class="col-md-4 col-sm-4 col-xs-12">
               <div class="x_panel tile fixed_height_320">
                 <div class="x_title">
-                  <h4>App Versions</h4>
+                  <h2>App Versions</h2>
                   <ul class="nav navbar-right panel_toolbox">
-                    <li><a class="collapse-link"><i class="fas fa-chevron-up"></i></a>
+                    <li><a class="collapse-link"><i class="fa fa-chevron-up"></i></a>
+                    </li>
                     <li class="dropdown">
-                      <a href="#" class="dropdown-toggle" data-bs-toggle="dropdown" role="button" aria-expanded="false"><i class="fas fa-wrench"></i></a>
-                      <div class="dropdown-menu" aria-labelledby="dropdownMenuButton">
-                          <a class="dropdown-item" href="#">Settings 1</a>
-                          <a class="dropdown-item" href="#">Settings 2</a>
-                        </div>
-                    <li><a class="btn-btn-close-link"><i class="fas fa-times"></i></a>
+                      <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-expanded="false"><i class="fa fa-wrench"></i></a>
+                      <ul class="dropdown-menu" role="menu">
+                        <li><a href="#">Settings 1</a>
+                        </li>
+                        <li><a href="#">Settings 2</a>
+                        </li>
+                      </ul>
+                    </li>
+                    <li><a class="close-link"><i class="fa fa-close"></i></a>
+                    </li>
                   </ul>
                   <div class="clearfix"></div>
                 </div>
                 <div class="x_content">
-                                        <h6>App Usage across versions</h6>
+                  <h4>App Usage across versions</h4>
                   <div class="widget_summary">
                     <div class="w_left w_25">
                       <span>0.1.5.2</span>
@@ -505,7 +416,7 @@
                     <div class="w_center w_55">
                       <div class="progress">
                         <div class="progress-bar bg-green" role="progressbar" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100" style="width: 66%;">
-                          <span class="visually-hidden">60% Complete</span>
+                          <span class="sr-only">60% Complete</span>
                         </div>
                       </div>
                     </div>
@@ -522,7 +433,7 @@
                     <div class="w_center w_55">
                       <div class="progress">
                         <div class="progress-bar bg-green" role="progressbar" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100" style="width: 45%;">
-                          <span class="visually-hidden">60% Complete</span>
+                          <span class="sr-only">60% Complete</span>
                         </div>
                       </div>
                     </div>
@@ -538,7 +449,7 @@
                     <div class="w_center w_55">
                       <div class="progress">
                         <div class="progress-bar bg-green" role="progressbar" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100" style="width: 25%;">
-                          <span class="visually-hidden">60% Complete</span>
+                          <span class="sr-only">60% Complete</span>
                         </div>
                       </div>
                     </div>
@@ -554,7 +465,7 @@
                     <div class="w_center w_55">
                       <div class="progress">
                         <div class="progress-bar bg-green" role="progressbar" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100" style="width: 5%;">
-                          <span class="visually-hidden">60% Complete</span>
+                          <span class="sr-only">60% Complete</span>
                         </div>
                       </div>
                     </div>
@@ -570,7 +481,7 @@
                     <div class="w_center w_55">
                       <div class="progress">
                         <div class="progress-bar bg-green" role="progressbar" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100" style="width: 2%;">
-                          <span class="visually-hidden">60% Complete</span>
+                          <span class="sr-only">60% Complete</span>
                         </div>
                       </div>
                     </div>
@@ -584,19 +495,24 @@
               </div>
             </div>
 
-            <div class="col-md-4 col-sm-4">
+            <div class="col-md-4 col-sm-4 col-xs-12">
               <div class="x_panel tile fixed_height_320 overflow_hidden">
                 <div class="x_title">
-                  <h4>Device Usage</h4>
+                  <h2>Device Usage</h2>
                   <ul class="nav navbar-right panel_toolbox">
-                    <li><a class="collapse-link"><i class="fas fa-chevron-up"></i></a>
+                    <li><a class="collapse-link"><i class="fa fa-chevron-up"></i></a>
+                    </li>
                     <li class="dropdown">
-                      <a href="#" class="dropdown-toggle" data-bs-toggle="dropdown" role="button" aria-expanded="false"><i class="fas fa-wrench"></i></a>
-                      <div class="dropdown-menu" aria-labelledby="dropdownMenuButton">
-                          <a class="dropdown-item" href="#">Settings 1</a>
-                          <a class="dropdown-item" href="#">Settings 2</a>
-                        </div>
-                    <li><a class="btn-btn-close-link"><i class="fas fa-times"></i></a>
+                      <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-expanded="false"><i class="fa fa-wrench"></i></a>
+                      <ul class="dropdown-menu" role="menu">
+                        <li><a href="#">Settings 1</a>
+                        </li>
+                        <li><a href="#">Settings 2</a>
+                        </li>
+                      </ul>
+                    </li>
+                    <li><a class="close-link"><i class="fa fa-close"></i></a>
+                    </li>
                   </ul>
                   <div class="clearfix"></div>
                 </div>
@@ -607,10 +523,10 @@
                         <p>Top 5</p>
                       </th>
                       <th>
-                        <div class="col-lg-7 col-md-7 col-sm-7">
+                        <div class="col-lg-7 col-md-7 col-sm-7 col-xs-7">
                           <p class="">Device</p>
                         </div>
-                        <div class="col-lg-5 col-md-5 col-sm-5">
+                        <div class="col-lg-5 col-md-5 col-sm-5 col-xs-5">
                           <p class="">Progress</p>
                         </div>
                       </th>
@@ -623,31 +539,31 @@
                         <table class="tile_info">
                           <tr>
                             <td>
-                              <p><i class="fas fa-square blue"></i>IOS </p>
+                              <p><i class="fa fa-square blue"></i>IOS </p>
                             </td>
                             <td>30%</td>
                           </tr>
                           <tr>
                             <td>
-                              <p><i class="fas fa-square green"></i>Android </p>
+                              <p><i class="fa fa-square green"></i>Android </p>
                             </td>
                             <td>10%</td>
                           </tr>
                           <tr>
                             <td>
-                              <p><i class="fas fa-square purple"></i>Blackberry </p>
+                              <p><i class="fa fa-square purple"></i>Blackberry </p>
                             </td>
                             <td>20%</td>
                           </tr>
                           <tr>
                             <td>
-                              <p><i class="fas fa-square aero"></i>Symbian </p>
+                              <p><i class="fa fa-square aero"></i>Symbian </p>
                             </td>
                             <td>15%</td>
                           </tr>
                           <tr>
                             <td>
-                              <p><i class="fas fa-square red"></i>Others </p>
+                              <p><i class="fa fa-square red"></i>Others </p>
                             </td>
                             <td>30%</td>
                           </tr>
@@ -660,40 +576,51 @@
             </div>
 
 
-            <div class="col-md-4 col-sm-4">
+            <div class="col-md-4 col-sm-4 col-xs-12">
               <div class="x_panel tile fixed_height_320">
                 <div class="x_title">
-                  <h4>Quick Settings</h4>
+                  <h2>Quick Settings</h2>
                   <ul class="nav navbar-right panel_toolbox">
-                    <li><a class="collapse-link"><i class="fas fa-chevron-up"></i></a>
+                    <li><a class="collapse-link"><i class="fa fa-chevron-up"></i></a>
+                    </li>
                     <li class="dropdown">
-                      <a href="#" class="dropdown-toggle" data-bs-toggle="dropdown" role="button" aria-expanded="false"><i class="fas fa-wrench"></i></a>
-                      <div class="dropdown-menu" aria-labelledby="dropdownMenuButton">
-                          <a class="dropdown-item" href="#">Settings 1</a>
-                          <a class="dropdown-item" href="#">Settings 2</a>
-                        </div>
-                    <li><a class="btn-btn-close-link"><i class="fas fa-times"></i></a>
+                      <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-expanded="false"><i class="fa fa-wrench"></i></a>
+                      <ul class="dropdown-menu" role="menu">
+                        <li><a href="#">Settings 1</a>
+                        </li>
+                        <li><a href="#">Settings 2</a>
+                        </li>
+                      </ul>
+                    </li>
+                    <li><a class="close-link"><i class="fa fa-close"></i></a>
+                    </li>
                   </ul>
                   <div class="clearfix"></div>
                 </div>
                 <div class="x_content">
                   <div class="dashboard-widget-content">
                     <ul class="quick-list">
-                      <li><i class="fas fa-calendar"></i><a href="#">Settings</a>
-                      <li><i class="fas fa-bars"></i><a href="#">Subscription</a>
-                      <li><i class="bi bi-bar-chart"></i><a href="#">Auto Renewal</a> </li>
-                      <li><i class="fas fa-line-chart"></i><a href="#">Achievements</a>
-                      <li><i class="bi bi-bar-chart"></i><a href="#">Auto Renewal</a> </li>
-                      <li><i class="fas fa-line-chart"></i><a href="#">Achievements</a>
-                      <li><i class="fas fa-area-chart"></i><a href="#">Logout</a>
+                      <li><i class="fa fa-calendar-o"></i><a href="#">Settings</a>
+                      </li>
+                      <li><i class="fa fa-bars"></i><a href="#">Subscription</a>
+                      </li>
+                      <li><i class="fa fa-bar-chart"></i><a href="#">Auto Renewal</a> </li>
+                      <li><i class="fa fa-line-chart"></i><a href="#">Achievements</a>
+                      </li>
+                      <li><i class="fa fa-bar-chart"></i><a href="#">Auto Renewal</a> </li>
+                      <li><i class="fa fa-line-chart"></i><a href="#">Achievements</a>
+                      </li>
+                      <li><i class="fa fa-area-chart"></i><a href="#">Logout</a>
+                      </li>
                     </ul>
 
                     <div class="sidebar-widget">
-                        <h6>Profile Completion</h6>
-                        <div id="profile_completion_gauge" style="width:160px;height:120px;margin:0 auto;"></div>
+                        <h4>Profile Completion</h4>
+                        <canvas width="150" height="80" id="chart_gauge_01" class="" style="width: 160px; height: 100px;"></canvas>
                         <div class="goal-wrapper">
-                          <span class="goal-value float-start">67%</span>
-                          <span id="goal-text" class="goal-value float-end">100%</span>
+                          <span id="gauge-text" class="gauge-value pull-left">0</span>
+                          <span class="gauge-value pull-left">%</span>
+                          <span id="goal-text" class="goal-value pull-right">100%</span>
                         </div>
                     </div>
                   </div>
@@ -705,401 +632,152 @@
 
 
           <div class="row">
-            <div class="col-md-4 col-sm-4">
+            <div class="col-md-4 col-sm-4 col-xs-12">
               <div class="x_panel">
                 <div class="x_title">
-                  <h4>Recent Activities <small>Sessions</small></h4>
+                  <h2>Recent Activities <small>Sessions</small></h2>
                   <ul class="nav navbar-right panel_toolbox">
-                    <li><a class="collapse-link"><i class="fas fa-chevron-up"></i></a>
+                    <li><a class="collapse-link"><i class="fa fa-chevron-up"></i></a>
+                    </li>
                     <li class="dropdown">
-                      <a href="#" class="dropdown-toggle" data-bs-toggle="dropdown" role="button" aria-expanded="false"><i class="fas fa-wrench"></i></a>
-                      <div class="dropdown-menu" aria-labelledby="dropdownMenuButton">
-                          <a class="dropdown-item" href="#">Settings 1</a>
-                          <a class="dropdown-item" href="#">Settings 2</a>
-                        </div>
-                    <li><a class="btn-btn-close-link"><i class="fas fa-times"></i></a>
+                      <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-expanded="false"><i class="fa fa-wrench"></i></a>
+                      <ul class="dropdown-menu" role="menu">
+                        <li><a href="#">Settings 1</a>
+                        </li>
+                        <li><a href="#">Settings 2</a>
+                        </li>
+                      </ul>
+                    </li>
+                    <li><a class="close-link"><i class="fa fa-close"></i></a>
+                    </li>
                   </ul>
                   <div class="clearfix"></div>
                 </div>
                 <div class="x_content">
                   <div class="dashboard-widget-content">
-                    <div class="activities-scroll">
-                      <ul class="list-unstyled timeline widget">
+
+                    <ul class="list-unstyled timeline widget">
                       <li>
                         <div class="block">
                           <div class="block_content">
-                            <h5 class="title">
-                              <a><i class="fas fa-shopping-cart" style="color: #26B99A; margin-right: 8px;"></i>New Order Received</a>
-                            </h5>
+                            <h2 class="title">
+                                              <a>Who Needs Sundance When You’ve Got&nbsp;Crowdfunding?</a>
+                                          </h2>
                             <div class="byline">
-                              <span>2 minutes ago</span> by <a>Customer #12455</a>
+                              <span>13 hours ago</span> by <a>Jane Smith</a>
                             </div>
-                            <p class="excerpt">Order #ORD-12455 for $2,350.00 has been placed. Customer ordered premium package with expedited shipping. <a>View Details</a>
+                            <p class="excerpt">Film festivals used to be do-or-die moments for movie makers. They were where you met the producers that could fund your project, and if the buyers liked your flick, they’d pay to Fast-forward and… <a>Read&nbsp;More</a>
                             </p>
                           </div>
                         </div>
+                      </li>
                       <li>
                         <div class="block">
                           <div class="block_content">
-                            <h5 class="title">
-                              <a><i class="fas fa-user-plus" style="color: #3498DB; margin-right: 8px;"></i>New User Registration</a>
-                            </h5>
+                            <h2 class="title">
+                                              <a>Who Needs Sundance When You’ve Got&nbsp;Crowdfunding?</a>
+                                          </h2>
                             <div class="byline">
-                              <span>15 minutes ago</span> by <a>john.doe@example.com</a>
+                              <span>13 hours ago</span> by <a>Jane Smith</a>
                             </div>
-                            <p class="excerpt">New user registered with premium membership. Account verified and welcome email sent successfully. <a>View Profile</a>
+                            <p class="excerpt">Film festivals used to be do-or-die moments for movie makers. They were where you met the producers that could fund your project, and if the buyers liked your flick, they’d pay to Fast-forward and… <a>Read&nbsp;More</a>
                             </p>
                           </div>
                         </div>
+                      </li>
                       <li>
                         <div class="block">
                           <div class="block_content">
-                            <h5 class="title">
-                              <a><i class="fas fa-credit-card" style="color: #F39C12; margin-right: 8px;"></i>Payment Processed</a>
-                            </h5>
+                            <h2 class="title">
+                                              <a>Who Needs Sundance When You’ve Got&nbsp;Crowdfunding?</a>
+                                          </h2>
                             <div class="byline">
-                              <span>32 minutes ago</span> by <a>Payment Gateway</a>
+                              <span>13 hours ago</span> by <a>Jane Smith</a>
                             </div>
-                            <p class="excerpt">Payment of $1,250.00 successfully processed for Order #ORD-12453. Funds have been deposited to merchant account. <a>View Transaction</a>
+                            <p class="excerpt">Film festivals used to be do-or-die moments for movie makers. They were where you met the producers that could fund your project, and if the buyers liked your flick, they’d pay to Fast-forward and… <a>Read&nbsp;More</a>
                             </p>
                           </div>
                         </div>
+                      </li>
                       <li>
                         <div class="block">
                           <div class="block_content">
-                            <h5 class="title">
-                              <a><i class="fas fa-star" style="color: #E74C3C; margin-right: 8px;"></i>Product Review Submitted</a>
-                            </h5>
+                            <h2 class="title">
+                                              <a>Who Needs Sundance When You’ve Got&nbsp;Crowdfunding?</a>
+                                          </h2>
                             <div class="byline">
-                              <span>1 hour ago</span> by <a>Sarah Johnson</a>
+                              <span>13 hours ago</span> by <a>Jane Smith</a>
                             </div>
-                            <p class="excerpt">5-star review submitted for "Premium Wireless Headphones". Customer praised excellent sound quality and fast delivery. <a>Read Review</a>
+                            <p class="excerpt">Film festivals used to be do-or-die moments for movie makers. They were where you met the producers that could fund your project, and if the buyers liked your flick, they’d pay to Fast-forward and… <a>Read&nbsp;More</a>
                             </p>
                           </div>
                         </div>
-                      <li>
-                        <div class="block">
-                          <div class="block_content">
-                            <h5 class="title">
-                              <a><i class="fas fa-truck" style="color: #9B59B6; margin-right: 8px;"></i>Shipment Dispatched</a>
-                            </h5>
-                            <div class="byline">
-                              <span>2 hours ago</span> by <a>Logistics Team</a>
-                            </div>
-                            <p class="excerpt">Order #ORD-12448 has been shipped via Express Delivery. Tracking number: EX123456789. Expected delivery: Tomorrow. <a>Track Package</a>
-                            </p>
-                          </div>
-                        </div>
-                      <li>
-                        <div class="block">
-                          <div class="block_content">
-                            <h5 class="title">
-                              <a><i class="fas fa-chart-line" style="color: #2ECC71; margin-right: 8px;"></i>Sales Milestone Achieved</a>
-                            </h5>
-                            <div class="byline">
-                              <span>3 hours ago</span> by <a>System</a>
-                            </div>
-                            <p class="excerpt">Congratulations! Monthly sales target of $50,000 achieved with 5 days remaining. Current total: $52,450. <a>View Report</a>
-                            </p>
-                          </div>
-                        </div>
-                      <li>
-                        <div class="block">
-                          <div class="block_content">
-                            <h5 class="title">
-                              <a><i class="fas fa-exclamation-triangle" style="color: #E67E22; margin-right: 8px;"></i>Inventory Alert</a>
-                            </h5>
-                            <div class="byline">
-                              <span>4 hours ago</span> by <a>Inventory System</a>
-                            </div>
-                            <p class="excerpt">Low stock alert: "Wireless Mouse Model X" has only 5 units remaining. Consider reordering to avoid stockouts. <a>Reorder Now</a>
-                            </p>
-                          </div>
-                        </div>
-                      </ul>
-                    </div>
+                      </li>
+                    </ul>
                   </div>
                 </div>
               </div>
-
-              <!-- Sales Statistics Widget -->
-              <div class="x_panel" style="min-height: 450px;">
-                <div class="x_title">
-                  <h4>Sales Statistics <small>Monthly overview</small></h4>
-                  <ul class="nav navbar-right panel_toolbox">
-                    <li><a class="collapse-link"><i class="fas fa-chevron-up"></i></a>
-                    <li class="dropdown">
-                      <a href="#" class="dropdown-toggle" data-bs-toggle="dropdown" role="button" aria-expanded="false"><i class="fas fa-wrench"></i></a>
-                      <div class="dropdown-menu" aria-labelledby="dropdownMenuButton">
-                          <a class="dropdown-item" href="#">Settings 1</a>
-                          <a class="dropdown-item" href="#">Settings 2</a>
-                        </div>
-                    <li><a class="btn-btn-close-link"><i class="fas fa-times"></i></a>
-                  </ul>
-                  <div class="clearfix"></div>
-                </div>
-                <div class="x_content">
-                  
-                  <!-- Chart Area -->
-                  <div style="position: relative; height: 120px; margin-bottom: 20px;">
-                    <svg viewBox="0 0 280 80" style="width: 100%; height: 100%;">
-                      <defs>
-                        <linearGradient id="salesGradient" x1="0%" y1="0%" x2="0%" y2="100%">
-                          <stop offset="0%" style="stop-color:#26B99A;stop-opacity:0.3" />
-                          <stop offset="100%" style="stop-color:#26B99A;stop-opacity:0.05" />
-                        </linearGradient>
-                      </defs>
-                      <!-- Area under curve -->
-                      <path d="M 20 60 Q 70 40 120 30 T 260 20 L 260 70 L 20 70 Z" fill="url(#salesGradient)"/>
-                      <!-- Main line -->
-                      <path d="M 20 60 Q 70 40 120 30 T 260 20" stroke="#26B99A" stroke-width="2.5" fill="none"/>
-                      <!-- Data points -->
-                      <circle cx="20" cy="60" r="3" fill="#26B99A"/>
-                      <circle cx="70" cy="40" r="3" fill="#26B99A"/>
-                      <circle cx="120" cy="30" r="4" fill="#26B99A"/>
-                      <circle cx="180" cy="25" r="3" fill="#26B99A"/>
-                      <circle cx="260" cy="20" r="3" fill="#26B99A"/>
-                    </svg>
-                    
-                    <!-- Floating info card -->
-                    <div style="position: absolute; top: 5px; right: 10px; background: white; border: 1px solid #E6E9ED; border-radius: 5px; padding: 6px 10px; box-shadow: 0 1px 3px rgba(0,0,0,0.1);">
-                      <div style="color: #73879C; font-size: 9px; margin-bottom: 2px;">March</div>
-                      <div style="color: #2A3F54; font-size: 11px; font-weight: 600;">$45k profit</div>
-                    </div>
-                  </div>
-
-                  <!-- Metrics Grid -->
-                  <div class="row">
-                    
-                    <!-- Weekly Sales -->
-                    <div class="col-md-6 col-sm-6" style="margin-bottom: 10px;">
-                      <div style="background: #f7f7f7; border: 1px solid #E6E9ED; border-radius: 3px; padding: 12px;">
-                        <div style="display: flex; align-items: center; margin-bottom: 6px;">
-                          <div style="display: flex; gap: 3px;">
-                            <div style="width: 5px; height: 5px; background: #26B99A; border-radius: 1px;"></div>
-                            <div style="width: 5px; height: 5px; background: #3498DB; border-radius: 1px;"></div>
-                            <div style="width: 5px; height: 5px; background: #E74C3C; border-radius: 1px;"></div>
-                          </div>
-                        </div>
-                        <h5 style="color: #2A3F54; font-size: 12px; font-weight: 600; margin: 0;">Weekly Sales</h5>
-                        <p style="color: #73879C; font-size: 10px; margin: 3px 0 0;">$12.4k this week</p>
-                      </div>
-                    </div>
-                    
-                    <!-- New Users -->
-                    <div class="col-md-6 col-sm-6" style="margin-bottom: 10px;">
-                      <div style="background: #f7f7f7; border: 1px solid #E6E9ED; border-radius: 3px; padding: 12px;">
-                        <div style="display: flex; align-items: center; margin-bottom: 6px;">
-                          <div style="width: 18px; height: 18px; background: rgba(52, 152, 219, 0.1); border-radius: 50%; display: flex; align-items: center; justify-content: center;">
-                            <i class="fas fa-user-plus" style="color: #3498DB; font-size: 8px;"></i>
-                          </div>
-                        </div>
-                        <h5 style="color: #2A3F54; font-size: 12px; font-weight: 600; margin: 0;">New Users</h5>
-                        <p style="color: #73879C; font-size: 10px; margin: 3px 0 0;">+245 this month</p>
-                      </div>
-                    </div>
-                    
-                    <!-- Item Orders -->
-                    <div class="col-md-6 col-sm-6" style="margin-bottom: 10px;">
-                      <div style="background: #f7f7f7; border: 1px solid #E6E9ED; border-radius: 3px; padding: 12px;">
-                        <div style="display: flex; align-items: center; margin-bottom: 6px;">
-                          <div style="width: 18px; height: 18px; background: rgba(243, 156, 18, 0.1); border-radius: 3px; display: flex; align-items: center; justify-content: center;">
-                            <i class="fas fa-shopping-bag" style="color: #F39C12; font-size: 8px;"></i>
-                          </div>
-                        </div>
-                        <h5 style="color: #2A3F54; font-size: 12px; font-weight: 600; margin: 0;">Item Orders</h5>
-                        <p style="color: #73879C; font-size: 10px; margin: 3px 0 0;">1,240 orders</p>
-                      </div>
-                    </div>
-                    
-                    <!-- Growth Rate -->
-                    <div class="col-md-6 col-sm-6" style="margin-bottom: 10px;">
-                      <div style="background: #f7f7f7; border: 1px solid #E6E9ED; border-radius: 3px; padding: 12px;">
-                        <div style="display: flex; align-items: center; margin-bottom: 6px;">
-                          <div style="width: 18px; height: 18px; background: rgba(38, 185, 154, 0.1); border-radius: 3px; display: flex; align-items: center; justify-content: center;">
-                            <i class="fas fa-chart-line" style="color: #26B99A; font-size: 8px;"></i>
-                          </div>
-                        </div>
-                        <h5 style="color: #2A3F54; font-size: 12px; font-weight: 600; margin: 0;">Growth Rate</h5>
-                        <p style="color: #73879C; font-size: 10px; margin: 3px 0 0;">+18.2% growth</p>
-                      </div>
-                    </div>
-                    
-                  </div>
-
-                </div>
-              </div>
-              <!-- End Sales Statistics Widget -->
             </div>
 
 
-            <div class="col-md-8 col-sm-8">
+            <div class="col-md-8 col-sm-8 col-xs-12">
 
-              <!-- Recent Orders Section -->
-              <div class="row">
-                <div class="col-md-12 col-sm-12">
-                  <div class="x_panel">
-                    <div class="x_title">
-                      <h4>Recent Orders <small>Latest transactions</small></h4>
-                      <ul class="nav navbar-right panel_toolbox">
-                        <li><a class="collapse-link"><i class="fas fa-chevron-up"></i></a>
-                        <li class="dropdown">
-                          <a href="#" class="dropdown-toggle" data-bs-toggle="dropdown" role="button" aria-expanded="false"><i class="fas fa-wrench"></i></a>
-                          <div class="dropdown-menu" aria-labelledby="dropdownMenuButton">
-                              <a class="dropdown-item" href="#">Settings 1</a>
-                              <a class="dropdown-item" href="#">Settings 2</a>
-                            </div>
-                        <li><a class="btn-btn-close-link"><i class="fas fa-times"></i></a>
-                      </ul>
-                      <div class="clearfix"></div>
-                    </div>
-                    <div class="x_content">
-                      <div class="recent-orders-scroll">
-                        <div class="table-responsive">
-                          <table class="table table-striped jambo_table bulk_action">
-                          <thead>
-                            <tr class="headings">
-                              <th class="column-title">Order ID</th>
-                              <th class="column-title">Customer</th>
-                              <th class="column-title">Product</th>
-                              <th class="column-title">Amount</th>
-                              <th class="column-title">Status</th>
-                              <th class="column-title">Date</th>
-                              <th class="column-title no-link last"><span class="nobr">Action</span></th>
-                            </tr>
-                          </thead>
-                          <tbody>
-                            <tr class="even pointer">
-                              <td class=" "><strong>#ORD-12455</strong></td>
-                              <td class=" ">John Smith</td>
-                              <td class=" ">Premium Wireless Headphones</td>
-                              <td class=" "><strong>$299.99</strong></td>
-                              <td class=" "><span class="badge bg-success">Completed</span></td>
-                              <td class=" ">Jan 15, 2029</td>
-                              <td class=" last"><a href="#" class="btn btn-sm btn-primary">View</a></td>
-                            </tr>
-                            <tr class="odd pointer">
-                              <td class=" "><strong>#ORD-12454</strong></td>
-                              <td class=" ">Emily Johnson</td>
-                              <td class=" ">Smart Watch Pro</td>
-                              <td class=" "><strong>$899.99</strong></td>
-                              <td class=" "><span class="badge bg-warning text-dark">Processing</span></td>
-                              <td class=" ">Jan 15, 2029</td>
-                              <td class=" last"><a href="#" class="btn btn-sm btn-primary">View</a></td>
-                            </tr>
-                            <tr class="even pointer">
-                              <td class=" "><strong>#ORD-12453</strong></td>
-                              <td class=" ">Michael Chen</td>
-                              <td class=" ">Gaming Laptop Elite</td>
-                              <td class=" "><strong>$1,899.99</strong></td>
-                              <td class=" "><span class="badge bg-info">Shipped</span></td>
-                              <td class=" ">Jan 14, 2029</td>
-                              <td class=" last"><a href="#" class="btn btn-sm btn-primary">View</a></td>
-                            </tr>
-                            <tr class="odd pointer">
-                              <td class=" "><strong>#ORD-12452</strong></td>
-                              <td class=" ">Sarah Davis</td>
-                              <td class=" ">Wireless Mouse Deluxe</td>
-                              <td class=" "><strong>$79.99</strong></td>
-                              <td class=" "><span class="badge bg-success">Completed</span></td>
-                              <td class=" ">Jan 14, 2029</td>
-                              <td class=" last"><a href="#" class="btn btn-sm btn-primary">View</a></td>
-                            </tr>
-                            <tr class="even pointer">
-                              <td class=" "><strong>#ORD-12451</strong></td>
-                              <td class=" ">Robert Wilson</td>
-                              <td class=" ">4K Monitor Pro</td>
-                              <td class=" "><strong>$649.99</strong></td>
-                              <td class=" "><span class="badge bg-danger">Cancelled</span></td>
-                              <td class=" ">Jan 13, 2029</td>
-                              <td class=" last"><a href="#" class="btn btn-sm btn-primary">View</a></td>
-                            </tr>
-                            <tr class="odd pointer">
-                              <td class=" "><strong>#ORD-12450</strong></td>
-                              <td class=" ">Lisa Brown</td>
-                              <td class=" ">Bluetooth Speaker Premium</td>
-                              <td class=" "><strong>$199.99</strong></td>
-                              <td class=" "><span class="badge bg-success">Completed</span></td>
-                              <td class=" ">Jan 13, 2029</td>
-                              <td class=" last"><a href="#" class="btn btn-sm btn-primary">View</a></td>
-                            </tr>
-                            <tr class="even pointer">
-                              <td class=" "><strong>#ORD-12449</strong></td>
-                              <td class=" ">David Garcia</td>
-                              <td class=" ">Mechanical Keyboard RGB</td>
-                              <td class=" "><strong>$159.99</strong></td>
-                              <td class=" "><span class="badge bg-warning text-dark">Processing</span></td>
-                              <td class=" ">Jan 12, 2029</td>
-                              <td class=" last"><a href="#" class="btn btn-sm btn-primary">View</a></td>
-                            </tr>
-                            <tr class="odd pointer">
-                              <td class=" "><strong>#ORD-12448</strong></td>
-                              <td class=" ">Anna Martinez</td>
-                              <td class=" ">Tablet Pro 12-inch</td>
-                              <td class=" "><strong>$799.99</strong></td>
-                              <td class=" "><span class="badge bg-info">Shipped</span></td>
-                              <td class=" ">Jan 12, 2029</td>
-                              <td class=" last"><a href="#" class="btn btn-sm btn-primary">View</a></td>
-                            </tr>
-                          </tbody>
-                        </table>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-              <!-- /Recent Orders Section -->
+
 
               <div class="row">
 
-                <div class="col-md-12 col-sm-12">
+                <div class="col-md-12 col-sm-12 col-xs-12">
                   <div class="x_panel">
                     <div class="x_title">
-                      <h4>Visitors location <small>geo-presentation</small></h4>
+                      <h2>Visitors location <small>geo-presentation</small></h2>
                       <ul class="nav navbar-right panel_toolbox">
-                        <li><a class="collapse-link"><i class="fas fa-chevron-up"></i></a>
+                        <li><a class="collapse-link"><i class="fa fa-chevron-up"></i></a>
+                        </li>
                         <li class="dropdown">
-                          <a href="#" class="dropdown-toggle" data-bs-toggle="dropdown" role="button" aria-expanded="false"><i class="fas fa-wrench"></i></a>
-                          <div class="dropdown-menu" aria-labelledby="dropdownMenuButton">
-                              <a class="dropdown-item" href="#">Settings 1</a>
-                              <a class="dropdown-item" href="#">Settings 2</a>
-                            </div>
-                        <li><a class="btn-btn-close-link"><i class="fas fa-times"></i></a>
+                          <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-expanded="false"><i class="fa fa-wrench"></i></a>
+                          <ul class="dropdown-menu" role="menu">
+                            <li><a href="#">Settings 1</a>
+                            </li>
+                            <li><a href="#">Settings 2</a>
+                            </li>
+                          </ul>
+                        </li>
+                        <li><a class="close-link"><i class="fa fa-close"></i></a>
+                        </li>
                       </ul>
                       <div class="clearfix"></div>
                     </div>
                     <div class="x_content">
                       <div class="dashboard-widget-content">
                         <div class="col-md-4 hidden-small">
-                          <h5 class="line_30">125.7k Views from 60 countries</h5>
+                          <h2 class="line_30">125.7k Views from 60 countries</h2>
 
                           <table class="countries_list">
                             <tbody>
                               <tr>
                                 <td>United States</td>
-                                <td class="fs15 fw700 text-end">33%</td>
+                                <td class="fs15 fw700 text-right">33%</td>
                               </tr>
                               <tr>
                                 <td>France</td>
-                                <td class="fs15 fw700 text-end">27%</td>
+                                <td class="fs15 fw700 text-right">27%</td>
                               </tr>
                               <tr>
                                 <td>Germany</td>
-                                <td class="fs15 fw700 text-end">16%</td>
+                                <td class="fs15 fw700 text-right">16%</td>
                               </tr>
                               <tr>
                                 <td>Spain</td>
-                                <td class="fs15 fw700 text-end">11%</td>
+                                <td class="fs15 fw700 text-right">11%</td>
                               </tr>
                               <tr>
                                 <td>Britain</td>
-                                <td class="fs15 fw700 text-end">10%</td>
+                                <td class="fs15 fw700 text-right">10%</td>
                               </tr>
                             </tbody>
                           </table>
                         </div>
-                        <div id="world-map-gdp" class="col-md-8 col-sm-12" style="height:230px;"></div>
+                        <div id="world-map-gdp" class="col-md-8 col-sm-12 col-xs-12" style="height:230px;"></div>
                       </div>
                     </div>
                   </div>
@@ -1110,19 +788,24 @@
 
 
                 <!-- Start to do list -->
-                <div class="col-md-6 col-sm-6">
+                <div class="col-md-6 col-sm-6 col-xs-12">
                   <div class="x_panel">
                     <div class="x_title">
-                      <h4>To Do List <small>Sample tasks</small></h4>
+                      <h2>To Do List <small>Sample tasks</small></h2>
                       <ul class="nav navbar-right panel_toolbox">
-                        <li><a class="collapse-link"><i class="fas fa-chevron-up"></i></a>
+                        <li><a class="collapse-link"><i class="fa fa-chevron-up"></i></a>
+                        </li>
                         <li class="dropdown">
-                          <a href="#" class="dropdown-toggle" data-bs-toggle="dropdown" role="button" aria-expanded="false"><i class="fas fa-wrench"></i></a>
-                          <div class="dropdown-menu" aria-labelledby="dropdownMenuButton">
-                              <a class="dropdown-item" href="#">Settings 1</a>
-                              <a class="dropdown-item" href="#">Settings 2</a>
-                            </div>
-                        <li><a class="btn-btn-close-link"><i class="fas fa-times"></i></a>
+                          <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-expanded="false"><i class="fa fa-wrench"></i></a>
+                          <ul class="dropdown-menu" role="menu">
+                            <li><a href="#">Settings 1</a>
+                            </li>
+                            <li><a href="#">Settings 2</a>
+                            </li>
+                          </ul>
+                        </li>
+                        <li><a class="close-link"><i class="fa fa-close"></i></a>
+                        </li>
                       </ul>
                       <div class="clearfix"></div>
                     </div>
@@ -1131,45 +814,41 @@
                       <div class="">
                         <ul class="to_do">
                           <li>
-                            <div class="form-check">
-                              <input type="checkbox" id="todo-item-1" class="form-check-input flat">
-                              <label for="todo-item-1" class="form-check-label">Schedule meeting with new client</label>
-                            </div>
+                            <p>
+                              <input type="checkbox" class="flat"> Schedule meeting with new client </p>
+                          </li>
                           <li>
-                            <div class="form-check">
-                              <input type="checkbox" id="todo-item-2" class="form-check-input flat">
-                              <label for="todo-item-2" class="form-check-label">Create email address for new intern</label>
-                            </div>
+                            <p>
+                              <input type="checkbox" class="flat"> Create email address for new intern</p>
+                          </li>
                           <li>
-                            <div class="form-check">
-                              <input type="checkbox" id="todo-item-3" class="form-check-input flat">
-                              <label for="todo-item-3" class="form-check-label">Have IT fix the network printer</label>
-                            </div>
+                            <p>
+                              <input type="checkbox" class="flat"> Have IT fix the network printer</p>
+                          </li>
                           <li>
-                            <div class="form-check">
-                              <input type="checkbox" id="todo-item-4" class="form-check-input flat">
-                              <label for="todo-item-4" class="form-check-label">Copy backups to offsite location</label>
-                            </div>
+                            <p>
+                              <input type="checkbox" class="flat"> Copy backups to offsite location</p>
+                          </li>
                           <li>
-                            <div class="form-check">
-                              <input type="checkbox" id="todo-item-5" class="form-check-input flat">
-                              <label for="todo-item-5" class="form-check-label">Food truck fixie locavors mcsweeney</label>
-                            </div>
+                            <p>
+                              <input type="checkbox" class="flat"> Food truck fixie locavors mcsweeney</p>
+                          </li>
                           <li>
-                            <div class="form-check">
-                              <input type="checkbox" id="todo-item-6" class="form-check-input flat">
-                              <label for="todo-item-6" class="form-check-label">Create email address for new intern</label>
-                            </div>
+                            <p>
+                              <input type="checkbox" class="flat"> Food truck fixie locavors mcsweeney</p>
+                          </li>
                           <li>
-                            <div class="form-check">
-                              <input type="checkbox" id="todo-item-7" class="form-check-input flat">
-                              <label for="todo-item-7" class="form-check-label">Have IT fix the network printer</label>
-                            </div>
+                            <p>
+                              <input type="checkbox" class="flat"> Create email address for new intern</p>
+                          </li>
                           <li>
-                            <div class="form-check">
-                              <input type="checkbox" id="todo-item-8" class="form-check-input flat">
-                              <label for="todo-item-8" class="form-check-label">Copy backups to offsite location</label>
-                            </div>
+                            <p>
+                              <input type="checkbox" class="flat"> Have IT fix the network printer</p>
+                          </li>
+                          <li>
+                            <p>
+                              <input type="checkbox" class="flat"> Copy backups to offsite location</p>
+                          </li>
                         </ul>
                       </div>
                     </div>
@@ -1178,19 +857,24 @@
                 <!-- End to do list -->
                 
                 <!-- start of weather widget -->
-                <div class="col-md-6 col-sm-6">
+                <div class="col-md-6 col-sm-6 col-xs-12">
                   <div class="x_panel">
                     <div class="x_title">
-                      <h4>Daily active users <small>Sessions</small></h4>
+                      <h2>Daily active users <small>Sessions</small></h2>
                       <ul class="nav navbar-right panel_toolbox">
-                        <li><a class="collapse-link"><i class="fas fa-chevron-up"></i></a>
+                        <li><a class="collapse-link"><i class="fa fa-chevron-up"></i></a>
+                        </li>
                         <li class="dropdown">
-                          <a href="#" class="dropdown-toggle" data-bs-toggle="dropdown" role="button" aria-expanded="false"><i class="fas fa-wrench"></i></a>
-                          <div class="dropdown-menu" aria-labelledby="dropdownMenuButton">
-                              <a class="dropdown-item" href="#">Settings 1</a>
-                              <a class="dropdown-item" href="#">Settings 2</a>
-                            </div>
-                        <li><a class="btn-btn-close-link"><i class="fas fa-times"></i></a>
+                          <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-expanded="false"><i class="fa fa-wrench"></i></a>
+                          <ul class="dropdown-menu" role="menu">
+                            <li><a href="#">Settings 1</a>
+                            </li>
+                            <li><a href="#">Settings 2</a>
+                            </li>
+                          </ul>
+                        </li>
+                        <li><a class="close-link"><i class="fa fa-close"></i></a>
+                        </li>
                       </ul>
                       <div class="clearfix"></div>
                     </div>
@@ -1211,13 +895,13 @@
                         </div>
                         <div class="col-sm-8">
                           <div class="weather-text">
-                            <h5>Texas <br><i>Partly Cloudy Day</i></h5>
+                            <h2>Texas <br><i>Partly Cloudy Day</i></h2>
                           </div>
                         </div>
                       </div>
-                                              <div class="col-sm-12">
-                        <div class="weather-text float-end">
-                          <h4 class="degrees">23</h4>
+                      <div class="col-sm-12">
+                        <div class="weather-text pull-right">
+                          <h3 class="degrees">23</h3>
                         </div>
                       </div>
 
@@ -1226,48 +910,48 @@
                       <div class="row weather-days">
                         <div class="col-sm-2">
                           <div class="daily-weather">
-                            <h6 class="day">Mon</h6>
-                            <h6 class="degrees">25</h6>
+                            <h2 class="day">Mon</h2>
+                            <h3 class="degrees">25</h3>
                             <canvas id="clear-day" width="32" height="32"></canvas>
                             <h5>15 <i>km/h</i></h5>
                           </div>
                         </div>
                         <div class="col-sm-2">
                           <div class="daily-weather">
-                            <h6 class="day">Tue</h6>
-                            <h6 class="degrees">25</h6>
+                            <h2 class="day">Tue</h2>
+                            <h3 class="degrees">25</h3>
                             <canvas height="32" width="32" id="rain"></canvas>
                             <h5>12 <i>km/h</i></h5>
                           </div>
                         </div>
                         <div class="col-sm-2">
                           <div class="daily-weather">
-                            <h6 class="day">Wed</h6>
-                            <h6 class="degrees">27</h6>
+                            <h2 class="day">Wed</h2>
+                            <h3 class="degrees">27</h3>
                             <canvas height="32" width="32" id="snow"></canvas>
                             <h5>14 <i>km/h</i></h5>
                           </div>
                         </div>
                         <div class="col-sm-2">
                           <div class="daily-weather">
-                            <h6 class="day">Thu</h6>
-                            <h6 class="degrees">28</h6>
+                            <h2 class="day">Thu</h2>
+                            <h3 class="degrees">28</h3>
                             <canvas height="32" width="32" id="sleet"></canvas>
                             <h5>15 <i>km/h</i></h5>
                           </div>
                         </div>
                         <div class="col-sm-2">
                           <div class="daily-weather">
-                            <h6 class="day">Fri</h6>
-                            <h6 class="degrees">28</h6>
+                            <h2 class="day">Fri</h2>
+                            <h3 class="degrees">28</h3>
                             <canvas height="32" width="32" id="wind"></canvas>
                             <h5>11 <i>km/h</i></h5>
                           </div>
                         </div>
                         <div class="col-sm-2">
                           <div class="daily-weather">
-                            <h6 class="day">Sat</h6>
-                            <h6 class="degrees">26</h6>
+                            <h2 class="day">Sat</h2>
+                            <h3 class="degrees">26</h3>
                             <canvas height="32" width="32" id="cloudy"></canvas>
                             <h5>10 <i>km/h</i></h5>
                           </div>
@@ -1287,7 +971,7 @@
 
         <!-- footer content -->
         <footer>
-          <div class="float-end">
+          <div class="pull-right">
             Gentelella - Bootstrap Admin Template by <a href="https://colorlib.com">Colorlib</a>
           </div>
           <div class="clearfix"></div>
@@ -1296,225 +980,46 @@
       </div>
     </div>
 
-    <!-- Date Range Picker Logic -->
-    <script type="text/javascript">
-    // Note: The "Uncaught (in promise) Error: A listener indicated an asynchronous response" 
-    // error is caused by browser extensions (like ad blockers) and can be safely ignored.
-    // It doesn't affect the functionality of our application.
-    
-    document.addEventListener('DOMContentLoaded', function() {
-      // Check if we have date picker elements
-      const startDatePicker = document.getElementById('startDatePicker');
-      const endDatePicker = document.getElementById('endDatePicker');
-      
-      if (startDatePicker && endDatePicker) {
-        try {
-          // TempusDominus is directly available in main-minimal.js
-          
-          const TempusDominus = window.TempusDominus || globalThis.TempusDominus;
-          const DateTime = window.DateTime || globalThis.DateTime;
-          
-          if (TempusDominus && DateTime) {
-            // Initialize the date pickers
-            const startPicker = new TempusDominus(startDatePicker, {
-              display: {
-                components: {
-                  clock: false,
-                  seconds: false
-                }
-              },
-              localization: {
-                format: 'MM/dd/yyyy',
-                hourCycle: 'h12'
-              }
-            });
-            
-            const endPicker = new TempusDominus(endDatePicker, {
-              display: {
-                components: {
-                  clock: false,
-                  seconds: false
-                }
-              },
-              localization: {
-                format: 'MM/dd/yyyy',
-                hourCycle: 'h12'
-              }
-            });
-            
-            // Set default dates (last 30 days)
-            try {
-              const today = new DateTime();
-              const thirtyDaysAgo = new DateTime().manipulate(-30, 'date');
-              
-              startPicker.dates.setValue(thirtyDaysAgo);
-              endPicker.dates.setValue(today);
-              
-            } catch (error) {
-            }
-            
-            // Link pickers
-            startDatePicker.addEventListener('change.td', function(e) {
-              endPicker.updateOptions({ restrictions: { maxDate: e.detail.date } });
-            });
-            
-            endDatePicker.addEventListener('change.td', function(e) {
-              startPicker.updateOptions({ restrictions: { minDate: e.detail.date } });
-            });
-            
-          } else {
-          }
-        } catch (error) {
-        }
-      }
-    });
+    <!-- jQuery -->
+    <script src="../vendors/jquery/dist/jquery.min.js"></script>
+    <!-- Bootstrap -->
+    <script src="../vendors/bootstrap/dist/js/bootstrap.min.js"></script>
+    <!-- FastClick -->
+    <script src="../vendors/fastclick/lib/fastclick.js"></script>
+    <!-- NProgress -->
+    <script src="../vendors/nprogress/nprogress.js"></script>
+    <!-- Chart.js -->
+    <script src="../vendors/Chart.js/dist/Chart.min.js"></script>
+    <!-- gauge.js -->
+    <script src="../vendors/gauge.js/dist/gauge.min.js"></script>
+    <!-- bootstrap-progressbar -->
+    <script src="../vendors/bootstrap-progressbar/bootstrap-progressbar.min.js"></script>
+    <!-- iCheck -->
+    <script src="../vendors/iCheck/icheck.min.js"></script>
+    <!-- Skycons -->
+    <script src="../vendors/skycons/skycons.js"></script>
+    <!-- Flot -->
+    <script src="../vendors/Flot/jquery.flot.js"></script>
+    <script src="../vendors/Flot/jquery.flot.pie.js"></script>
+    <script src="../vendors/Flot/jquery.flot.time.js"></script>
+    <script src="../vendors/Flot/jquery.flot.stack.js"></script>
+    <script src="../vendors/Flot/jquery.flot.resize.js"></script>
+    <!-- Flot plugins -->
+    <script src="../vendors/flot.orderbars/js/jquery.flot.orderBars.js"></script>
+    <script src="../vendors/flot-spline/js/jquery.flot.spline.min.js"></script>
+    <script src="../vendors/flot.curvedlines/curvedLines.js"></script>
+    <!-- DateJS -->
+    <script src="../vendors/DateJS/build/date.js"></script>
+    <!-- JQVMap -->
+    <script src="../vendors/jqvmap/dist/jquery.vmap.js"></script>
+    <script src="../vendors/jqvmap/dist/maps/jquery.vmap.world.js"></script>
+    <script src="../vendors/jqvmap/examples/js/jquery.vmap.sampledata.js"></script>
+    <!-- bootstrap-daterangepicker -->
+    <script src="../vendors/moment/min/moment.min.js"></script>
+    <script src="../vendors/bootstrap-daterangepicker/daterangepicker.js"></script>
 
-    // Dashboard chart initialization - define functions first
-    function initializeDashboardChart() {
-      const container = document.getElementById('chart_plot_01');
-      if (!container) return;
-      
-      // Create canvas element
-      const canvas = document.createElement('canvas');
-      canvas.width = container.offsetWidth || 800;
-      canvas.height = 400;
-      container.innerHTML = ''; // Clear any existing content
-      container.appendChild(canvas);
-      
-      const ctx = canvas.getContext('2d');
-      if (!ctx) return;
-
-      // Sample data for the main dashboard chart
-      const chartData = {
-        labels: ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'],
-        datasets: [{
-          label: 'Revenue',
-          data: [12, 19, 8, 15, 22, 18, 25, 32, 28, 35, 30, 40],
-          borderColor: '#1ABB9C',
-          backgroundColor: 'rgba(26, 187, 156, 0.1)',
-          borderWidth: 2,
-          fill: true,
-          tension: 0.4
-        }, {
-          label: 'Expenses',
-          data: [8, 12, 6, 10, 15, 12, 18, 22, 20, 25, 22, 28],
-          borderColor: '#E74C3C',
-          backgroundColor: 'rgba(231, 76, 60, 0.1)',
-          borderWidth: 2,
-          fill: true,
-          tension: 0.4
-        }]
-      };
-
-      const config = {
-        type: 'line',
-        data: chartData,
-        options: {
-          responsive: true,
-          maintainAspectRatio: false,
-          plugins: {
-            legend: {
-              position: 'top',
-            },
-            title: {
-              display: true,
-              text: 'Monthly Financial Overview'
-            }
-          },
-          scales: {
-            y: {
-              beginAtZero: true,
-              grid: {
-                color: 'rgba(0,0,0,0.1)'
-              }
-            },
-            x: {
-              grid: {
-                color: 'rgba(0,0,0,0.1)'
-              }
-            }
-          }
-        }
-      };
-
-      new Chart(ctx, config);
-    }
-
-    // Profile completion gauge
-    function initializeProfileGauge() {
-      const gaugeElement = document.getElementById('profile_completion_gauge');
-      if (!gaugeElement) return;
-
-      // Create a simple donut chart for profile completion
-      const canvas = document.createElement('canvas');
-      canvas.width = 160;
-      canvas.height = 120;
-      gaugeElement.appendChild(canvas);
-      const ctx = canvas.getContext('2d');
-
-      const data = {
-        datasets: [{
-          data: [67, 33],
-          backgroundColor: ['#1ABB9C', '#ECF0F1'],
-          borderWidth: 0
-        }]
-      };
-
-      const config = {
-        type: 'doughnut',
-        data: data,
-        options: {
-          responsive: true,
-          maintainAspectRatio: false,
-          cutout: '75%',
-          plugins: {
-            legend: {
-              display: false
-            },
-            tooltip: {
-              enabled: false
-            }
-          }
-        }
-      };
-
-      new Chart(ctx, config);
-    }
-
-    // Initialize charts - Chart.js is directly available in main-minimal.js
-    document.addEventListener('DOMContentLoaded', function() {
-      
-      // Check if basic elements exist
-      const chartContainer = document.getElementById('chart_plot_01');
-      const collapseLinks = document.querySelectorAll('.collapse-link');
-      
-      if (chartContainer) {
-        // Wait for Chart.js to be available (from module)
-        function waitForChart() {
-          if (typeof window.Chart !== 'undefined') {
-            try {
-              
-              // Initialize main dashboard chart
-              initializeDashboardChart();
-              
-              // Initialize profile completion gauge
-              if (document.getElementById('profile_completion_gauge')) {
-                initializeProfileGauge();
-              }
-              
-            } catch (error) {
-            }
-          } else {
-            // Try again in 50ms
-            setTimeout(waitForChart, 50);
-          }
-        }
-        
-        // Start waiting
-        waitForChart();
-      } else {
-      }
-    });
-    </script>
+    <!-- Custom Theme Scripts -->
+    <script src="../build/js/custom.min.js"></script>
+	
   </body>
 </html>

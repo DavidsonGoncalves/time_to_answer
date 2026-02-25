@@ -4,24 +4,29 @@
     <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
     <!-- Meta, title, CSS, favicons, etc. -->
     <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
 
     <title>Gentelella Alela! | </title>
 
     <!-- Bootstrap -->
+    <link href="../vendors/bootstrap/dist/css/bootstrap.min.css" rel="stylesheet">
     <!-- Font Awesome -->
+    <link href="../vendors/font-awesome/css/font-awesome.min.css" rel="stylesheet">
     <!-- NProgress -->
+    <link href="../vendors/nprogress/nprogress.css" rel="stylesheet">
+    
     <!-- Custom styling plus plugins -->
-    <script type="module" src="/src/main-minimal.js"></script>
+    <link href="../build/css/custom.min.css" rel="stylesheet">
   </head>
 
-  <body class="nav-md page-typography">
+  <body class="nav-md">
     <div class="container body">
       <div class="main_container">
-        <aside class="col-md-3 left_col" aria-label="Sidebar navigation">
+        <div class="col-md-3 left_col">
           <div class="left_col scroll-view">
-            <div class="navbar nav_title border-0">
-              <a href="index.html" class="site_title"><img src="images/logo.svg" alt="Gentelella Alela!" class="logo-full logo-main" loading="lazy"><img src="images/logo-icon.svg" alt="Gentelella" class="logo-icon" loading="lazy"></a>
+            <div class="navbar nav_title" style="border: 0;">
+              <a href="index.html" class="site_title"><i class="fa fa-paw"></i> <span>Gentelella Alela!</span></a>
             </div>
 
             <div class="clearfix"></div>
@@ -29,11 +34,11 @@
             <!-- menu profile quick info -->
             <div class="profile clearfix">
               <div class="profile_pic">
-                <img src="images/img.jpg" alt="User profile photo" class="img-circle profile_img" loading="lazy">
+                <img src="images/img.jpg" alt="..." class="img-circle profile_img">
               </div>
               <div class="profile_info">
                 <span>Welcome,</span>
-                <h4>John Doe</h4>
+                <h2>John Doe</h2>
               </div>
             </div>
             <!-- /menu profile quick info -->
@@ -45,15 +50,14 @@
               <div class="menu_section">
                 <h3>General</h3>
                 <ul class="nav side-menu">
-                  <li><a href="https://dashboardpack.com/?utm_source=gentelella&utm_medium=sidebar&utm_campaign=premium" target="_blank"><i class="bi bi-stars"></i> Go Pro <span class="badge bg-warning">Pro</span></a></li>
-                  <li><a><i class="bi bi-house"></i> Home <span class="bi bi-chevron-down"></span></a>
+                  <li><a><i class="fa fa-home"></i> Home <span class="fa fa-chevron-down"></span></a>
                     <ul class="nav child_menu">
-                      <li><a href="index.html">Dashboard 1</a></li>
-                      <li><a href="index2.html">Dashboard 2</a></li>
-                      <li><a href="index3.html">Dashboard 3</a></li>
-                      <li><a href="index4.html">Dashboard 4</a></li>
+                      <li><a href="index.html">Dashboard</a></li>
+                      <li><a href="index2.html">Dashboard2</a></li>
+                      <li><a href="index3.html">Dashboard3</a></li>
                     </ul>
-                  <li><a><i class="bi bi-pencil-square"></i> Forms <span class="bi bi-chevron-down"></span></a>
+                  </li>
+                  <li><a><i class="fa fa-edit"></i> Forms <span class="fa fa-chevron-down"></span></a>
                     <ul class="nav child_menu">
                       <li><a href="form.html">General Form</a></li>
                       <li><a href="form_advanced.html">Advanced Components</a></li>
@@ -62,39 +66,47 @@
                       <li><a href="form_upload.html">Form Upload</a></li>
                       <li><a href="form_buttons.html">Form Buttons</a></li>
                     </ul>
-                  <li><a><i class="bi bi-display"></i> UI Elements <span class="badge bg-danger">Hot</span> <span class="bi bi-chevron-down"></span></a>
+                  </li>
+                  <li><a><i class="fa fa-desktop"></i> UI Elements <span class="fa fa-chevron-down"></span></a>
                     <ul class="nav child_menu">
                       <li><a href="general_elements.html">General Elements</a></li>
                       <li><a href="media_gallery.html">Media Gallery</a></li>
                       <li><a href="typography.html">Typography</a></li>
                       <li><a href="icons.html">Icons</a></li>
+                      <li><a href="glyphicons.html">Glyphicons</a></li>
                       <li><a href="widgets.html">Widgets</a></li>
                       <li><a href="invoice.html">Invoice</a></li>
                       <li><a href="inbox.html">Inbox</a></li>
                       <li><a href="calendar.html">Calendar</a></li>
                     </ul>
-                  <li><a><i class="bi bi-table"></i> Tables <span class="bi bi-chevron-down"></span></a>
+                  </li>
+                  <li><a><i class="fa fa-table"></i> Tables <span class="fa fa-chevron-down"></span></a>
                     <ul class="nav child_menu">
                       <li><a href="tables.html">Tables</a></li>
                       <li><a href="tables_dynamic.html">Table Dynamic</a></li>
                     </ul>
-                  <li><a><i class="bi bi-bar-chart"></i> Data Presentation <span class="badge bg-success">New</span> <span class="bi bi-chevron-down"></span></a>
+                  </li>
+                  <li><a><i class="fa fa-bar-chart-o"></i> Data Presentation <span class="fa fa-chevron-down"></span></a>
                     <ul class="nav child_menu">
-                      <li><a href="chartjs.html">Chart.js</a></li>
-                      <li><a href="echarts.html">ECharts <span class="badge bg-info">Updated</span></a></li>
+                      <li><a href="chartjs.html">Chart JS</a></li>
+                      <li><a href="chartjs2.html">Chart JS2</a></li>
+                      <li><a href="morisjs.html">Moris JS</a></li>
+                      <li><a href="echarts.html">ECharts</a></li>
                       <li><a href="other_charts.html">Other Charts</a></li>
                     </ul>
-                  <li><a><i class="bi bi-layout-split"></i>Layouts <span class="bi bi-chevron-down"></span></a>
+                  </li>
+                  <li><a><i class="fa fa-clone"></i>Layouts <span class="fa fa-chevron-down"></span></a>
                     <ul class="nav child_menu">
                       <li><a href="fixed_sidebar.html">Fixed Sidebar</a></li>
                       <li><a href="fixed_footer.html">Fixed Footer</a></li>
                     </ul>
+                  </li>
                 </ul>
               </div>
               <div class="menu_section">
                 <h3>Live On</h3>
                 <ul class="nav side-menu">
-                  <li><a><i class="bi bi-file-earmark-text"></i> Additional Pages <span class="bi bi-chevron-down"></span></a>
+                  <li><a><i class="fa fa-bug"></i> Additional Pages <span class="fa fa-chevron-down"></span></a>
                     <ul class="nav child_menu">
                       <li><a href="e_commerce.html">E-commerce</a></li>
                       <li><a href="projects.html">Projects</a></li>
@@ -102,7 +114,8 @@
                       <li><a href="contacts.html">Contacts</a></li>
                       <li><a href="profile.html">Profile</a></li>
                     </ul>
-                  <li><a><i class="bi bi-window-stack"></i> Extras <span class="bi bi-chevron-down"></span></a>
+                  </li>
+                  <li><a><i class="fa fa-windows"></i> Extras <span class="fa fa-chevron-down"></span></a>
                     <ul class="nav child_menu">
                       <li><a href="page_403.html">403 Error</a></li>
                       <li><a href="page_404.html">404 Error</a></li>
@@ -111,18 +124,25 @@
                       <li><a href="login.html">Login Page</a></li>
                       <li><a href="pricing_tables.html">Pricing Tables</a></li>
                     </ul>
-                  <li><a><i class="bi bi-diagram-3"></i> Multilevel Menu <span class="bi bi-chevron-down"></span></a>
+                  </li>
+                  <li><a><i class="fa fa-sitemap"></i> Multilevel Menu <span class="fa fa-chevron-down"></span></a>
                     <ul class="nav child_menu">
-                        <li><a href="#level1_1">Level One</a></li>
-                        <li><a>Level One<span class="bi bi-chevron-down"></span></a>
+                        <li><a href="#level1_1">Level One</a>
+                        <li><a>Level One<span class="fa fa-chevron-down"></span></a>
                           <ul class="nav child_menu">
                             <li class="sub_menu"><a href="level2.html">Level Two</a>
+                            </li>
                             <li><a href="#level2_1">Level Two</a>
+                            </li>
                             <li><a href="#level2_2">Level Two</a>
+                            </li>
                           </ul>
-                        <li><a href="#level1_2">Level One</a></li>
+                        </li>
+                        <li><a href="#level1_2">Level One</a>
+                        </li>
                     </ul>
-                  <li><a href="landing.html"><i class="bi bi-laptop"></i> Landing Page <span class="badge bg-info">Updated</span></a></li>
+                  </li>                  
+                  <li><a href="javascript:void(0)"><i class="fa fa-laptop"></i> Landing Page <span class="label label-success pull-right">Coming Soon</span></a></li>
                 </ul>
               </div>
 
@@ -131,17 +151,17 @@
 
             <!-- /menu footer buttons -->
             <div class="sidebar-footer hidden-small">
-              <a data-bs-toggle="tooltip" data-bs-placement="top" title="Settings">
-                <span class="fas fa-cog" aria-hidden="true"></span>
+              <a data-toggle="tooltip" data-placement="top" title="Settings">
+                <span class="glyphicon glyphicon-cog" aria-hidden="true"></span>
               </a>
-              <a data-bs-toggle="tooltip" data-bs-placement="top" title="FullScreen">
-                <span class="fas fa-expand" aria-hidden="true"></span>
+              <a data-toggle="tooltip" data-placement="top" title="FullScreen">
+                <span class="glyphicon glyphicon-fullscreen" aria-hidden="true"></span>
               </a>
-              <a data-bs-toggle="tooltip" data-bs-placement="top" title="Lock">
-                <span class="fas fa-eye-slash" aria-hidden="true"></span>
+              <a data-toggle="tooltip" data-placement="top" title="Lock">
+                <span class="glyphicon glyphicon-eye-close" aria-hidden="true"></span>
               </a>
-              <a data-bs-toggle="tooltip" data-bs-placement="top" title="Logout" href="login.html">
-                <span class="fas fa-power-off" aria-hidden="true"></span>
+              <a data-toggle="tooltip" data-placement="top" title="Logout" href="login.html">
+                <span class="glyphicon glyphicon-off" aria-hidden="true"></span>
               </a>
             </div>
             <!-- /menu footer buttons -->
@@ -150,93 +170,103 @@
 
         <!-- top navigation -->
         <div class="top_nav">
-            <div class="nav_menu d-flex align-items-center justify-content-between">
-                <div class="nav toggle">
-                  <a id="menu_toggle"><i class="fas fa-bars"></i></a>
-                </div>
-                <nav class="nav navbar-nav ms-auto">
-                <ul class="navbar-right d-flex align-items-center gap-3 pe-3">
-                <li class="nav-item dropdown">
-                    <a href="#" role="button" class="dropdown-toggle info-number" id="navbarDropdown1" data-bs-toggle="dropdown" aria-expanded="false">
-                      <i class="fas fa-envelope"></i>
-                      <span class="badge bg-green">6</span>
-                    </a>
-                    <ul class="dropdown-menu dropdown-menu-end list-unstyled msg_list dropdown-menu-lg" role="menu" aria-labelledby="navbarDropdown1">
-                      <li class="nav-item">
-                        <a class="dropdown-item">
-                          <span class="image"><img src="images/img.jpg" alt="Profile Image" /></span>
-                          <span>
-                            <span>John Smith</span>
-                            <span class="time">3 mins ago</span>
-                          </span>
-                          <span class="message">
-                            Film festivals used to be do-or-die moments for movie makers. They were where...
-                          </span>
-                        </a>
-                      <li class="nav-item">
-                        <a class="dropdown-item">
-                          <span class="image"><img src="images/img.jpg" alt="Profile Image" /></span>
-                          <span>
-                            <span>John Smith</span>
-                            <span class="time">3 mins ago</span>
-                          </span>
-                          <span class="message">
-                            Film festivals used to be do-or-die moments for movie makers. They were where...
-                          </span>
-                        </a>
-                      <li class="nav-item">
-                        <a class="dropdown-item">
-                          <span class="image"><img src="images/img.jpg" alt="Profile Image" /></span>
-                          <span>
-                            <span>John Smith</span>
-                            <span class="time">3 mins ago</span>
-                          </span>
-                          <span class="message">
-                            Film festivals used to be do-or-die moments for movie makers. They were where...
-                          </span>
-                        </a>
-                      <li class="nav-item">
-                        <a class="dropdown-item">
-                          <span class="image"><img src="images/img.jpg" alt="Profile Image" /></span>
-                          <span>
-                            <span>John Smith</span>
-                            <span class="time">3 mins ago</span>
-                          </span>
-                          <span class="message">
-                            Film festivals used to be do-or-die moments for movie makers. They were where...
-                          </span>
-                        </a>
-                      <li class="nav-item">
-                        <div class="text-center">
-                          <a class="dropdown-item">
-                            <strong>See All Alerts</strong>
-                            <i class="fas fa-angle-right"></i>
-                          </a>
-                        </div>
-                    </ul>
+          <div class="nav_menu">
+            <nav>
+              <div class="nav toggle">
+                <a id="menu_toggle"><i class="fa fa-bars"></i></a>
+              </div>
+
+              <ul class="nav navbar-nav navbar-right">
+                <li class="">
+                  <a href="javascript:;" class="user-profile dropdown-toggle" data-toggle="dropdown" aria-expanded="false">
+                    <img src="images/img.jpg" alt="">John Doe
+                    <span class=" fa fa-angle-down"></span>
+                  </a>
+                  <ul class="dropdown-menu dropdown-usermenu pull-right">
+                    <li><a href="javascript:;"> Profile</a></li>
+                    <li>
+                      <a href="javascript:;">
+                        <span class="badge bg-red pull-right">50%</span>
+                        <span>Settings</span>
+                      </a>
+                    </li>
+                    <li><a href="javascript:;">Help</a></li>
+                    <li><a href="login.html"><i class="fa fa-sign-out pull-right"></i> Log Out</a></li>
+                  </ul>
                 </li>
-                <li class="nav-item dropdown">
-                    <a href="#" role="button" class="user-profile dropdown-toggle" aria-haspopup="true" id="navbarDropdown" data-bs-toggle="dropdown" aria-expanded="false">
-                      <img src="images/img.jpg" alt="">John Doe
-                    </a>
-                    <div class="dropdown-menu dropdown-menu-end dropdown-usermenu dropdown-menu-sm" aria-labelledby="navbarDropdown">
-                      <a class="dropdown-item"  href="#" role="button"> Profile</a>
-                        <a class="dropdown-item"  href="#" role="button">
-                          <span class="badge bg-red float-end">50%</span>
-                          <span>Settings</span>
+
+                <li role="presentation" class="dropdown">
+                  <a href="javascript:;" class="dropdown-toggle info-number" data-toggle="dropdown" aria-expanded="false">
+                    <i class="fa fa-envelope-o"></i>
+                    <span class="badge bg-green">6</span>
+                  </a>
+                  <ul id="menu1" class="dropdown-menu list-unstyled msg_list" role="menu">
+                    <li>
+                      <a>
+                        <span class="image"><img src="images/img.jpg" alt="Profile Image" /></span>
+                        <span>
+                          <span>John Smith</span>
+                          <span class="time">3 mins ago</span>
+                        </span>
+                        <span class="message">
+                          Film festivals used to be do-or-die moments for movie makers. They were where...
+                        </span>
+                      </a>
+                    </li>
+                    <li>
+                      <a>
+                        <span class="image"><img src="images/img.jpg" alt="Profile Image" /></span>
+                        <span>
+                          <span>John Smith</span>
+                          <span class="time">3 mins ago</span>
+                        </span>
+                        <span class="message">
+                          Film festivals used to be do-or-die moments for movie makers. They were where...
+                        </span>
+                      </a>
+                    </li>
+                    <li>
+                      <a>
+                        <span class="image"><img src="images/img.jpg" alt="Profile Image" /></span>
+                        <span>
+                          <span>John Smith</span>
+                          <span class="time">3 mins ago</span>
+                        </span>
+                        <span class="message">
+                          Film festivals used to be do-or-die moments for movie makers. They were where...
+                        </span>
+                      </a>
+                    </li>
+                    <li>
+                      <a>
+                        <span class="image"><img src="images/img.jpg" alt="Profile Image" /></span>
+                        <span>
+                          <span>John Smith</span>
+                          <span class="time">3 mins ago</span>
+                        </span>
+                        <span class="message">
+                          Film festivals used to be do-or-die moments for movie makers. They were where...
+                        </span>
+                      </a>
+                    </li>
+                    <li>
+                      <div class="text-center">
+                        <a>
+                          <strong>See All Alerts</strong>
+                          <i class="fa fa-angle-right"></i>
                         </a>
-                    <a class="dropdown-item"  href="#" role="button">Help</a>
-                      <a class="dropdown-item"  href="login.html"><i class="fas fa-sign-out-alt float-end"></i> Log Out</a>
-                    </div>
+                      </div>
+                    </li>
+                  </ul>
                 </li>
               </ul>
-              </nav>
-            </div>
+            </nav>
           </div>
+        </div>
         <!-- /top navigation -->
 
         <!-- page content -->
-        <main class="right_col" role="main" aria-label="Main content">
+        <div class="right_col" role="main">
           <div class="">
             <div class="page-title">
               <div class="title_left">
@@ -244,12 +274,12 @@
               </div>
 
               <div class="title_right">
-                <div class="col-md-5 col-sm-5 mb-3 float-end top_search">
-                  <div class="input-group search-bar-fix">
-                    <input type="text" class="form-control" placeholder="Search typography...">
-                    <button class="btn btn-outline-secondary" type="button">
-                      <i class="fas fa-search"></i>
-                    </button>
+                <div class="col-md-5 col-sm-5 col-xs-12 form-group pull-right top_search">
+                  <div class="input-group">
+                    <input type="text" class="form-control" placeholder="Search for...">
+                    <span class="input-group-btn">
+                        <button class="btn btn-default" type="button">Go!</button>
+                    </span>
                   </div>
                 </div>
               </div>
@@ -257,378 +287,66 @@
 
             <div class="clearfix"></div>
 
-            <!-- Headings Section -->
-            <div class="row mb-4">
+            <div class="row">
               <div class="col-md-12">
                 <div class="x_panel">
                   <div class="x_title">
-                    <h4>Headings <small>HTML heading elements with Bootstrap 5 utilities</small></h4>
+                    <h2>Typography <small>different design elements</small></h2>
                     <ul class="nav navbar-right panel_toolbox">
-                      <li><a class="collapse-link"><i class="fas fa-chevron-up"></i></a></li>
-                      <li><a class="btn-btn-close-link"><i class="fas fa-times"></i></a></li>
+                      <li><a class="collapse-link"><i class="fa fa-chevron-up"></i></a>
+                      </li>
+                      <li class="dropdown">
+                        <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-expanded="false"><i class="fa fa-wrench"></i></a>
+                        <ul class="dropdown-menu" role="menu">
+                          <li><a href="#">Settings 1</a>
+                          </li>
+                          <li><a href="#">Settings 2</a>
+                          </li>
+                        </ul>
+                      </li>
+                      <li><a class="close-link"><i class="fa fa-close"></i></a>
+                      </li>
                     </ul>
                     <div class="clearfix"></div>
                   </div>
                   <div class="x_content">
-                    <div class="row">
-                      <div class="col-md-6">
-                        <h1>h1. Bootstrap heading <small class="text-muted">Secondary text</small></h1>
-                        <h4>h2. Bootstrap heading <small class="text-muted">Secondary text</small></h4>
-                        <h3>h3. Bootstrap heading <small class="text-muted">Secondary text</small></h3>
-                        <h4>h4. Bootstrap heading <small class="text-muted">Secondary text</small></h4>
-                        <h5>h5. Bootstrap heading <small class="text-muted">Secondary text</small></h5>
-                        <h6>h6. Bootstrap heading <small class="text-muted">Secondary text</small></h6>
-                      </div>
-                      <div class="col-md-6">
-                        <h3>Display Headings <small class="text-muted">For dramatic impact</small></h3>
-                        <p class="text-muted small mb-3">Display headings are extra-large headings designed for hero sections and prominent titles.</p>
-                        <div class="display-examples">
-                          <h1 class="display-1">HERO TITLE</h1>
-                          <p class="text-muted small">display-1 • 6rem (96px) • For main landing pages</p>
-                          
-                          <h1 class="display-2 mt-4">Feature Launch</h1>
-                          <p class="text-muted small">display-2 • 5.5rem (88px) • For major announcements</p>
-                          
-                          <h1 class="display-3 mt-4">Section Header</h1>
-                          <p class="text-muted small">display-3 • 4.5rem (72px) • For prominent sections</p>
-                          
-                          <h1 class="display-4 mt-4">Product Title</h1>
-                          <p class="text-muted small">display-4 • 3.5rem (56px) • For product features</p>
-                          
-                          <h1 class="display-5 mt-4">Call to Action</h1>
-                          <p class="text-muted small">display-5 • 3rem (48px) • For marketing CTAs</p>
-                          
-                          <h1 class="display-6 mt-4">Subtitle</h1>
-                          <p class="text-muted small">display-6 • 2.5rem (40px) • For large subtitles</p>
-                        </div>
-                      </div>
+
+                    <div class="col-md-8 col-lg-8 col-sm-7">
+                      <!-- blockquote -->
+                      <blockquote>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer
+                          posuere erat a ante Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante.</p>
+                        <footer>Someone famous in <cite title="Source Title">Source Title</cite>
+                        </footer>
+                      </blockquote>
+
+                      <blockquote class="blockquote-reverse">
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer
+                          posuere erat a ante Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante.</p>
+                        <footer>Someone famous in <cite title="Source Title">Source Title</cite>
+                        </footer>
+                      </blockquote>
                     </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <!-- Text Elements Section -->
-            <div class="row mb-4">
-              <div class="col-md-6">
-                <div class="x_panel">
-                  <div class="x_title">
-                    <h4>Text Elements <small>Inline text elements</small></h4>
-                    <ul class="nav navbar-right panel_toolbox">
-                      <li><a class="collapse-link"><i class="fas fa-chevron-up"></i></a></li>
-                      <li><a class="btn-btn-close-link"><i class="fas fa-times"></i></a></li>
-                    </ul>
-                    <div class="clearfix"></div>
-                  </div>
-                  <div class="x_content">
-                    <p class="lead">This is a lead paragraph. It stands out from regular paragraphs.</p>
-                    
-                    <p>You can use the mark tag to <mark>highlight</mark> text.</p>
-                    <p><del>This line of text is meant to be treated as deleted text.</del></p>
-                    <p><s>This line of text is meant to be treated as no longer accurate.</s></p>
-                    <p><ins>This line of text is meant to be treated as an addition to the document.</ins></p>
-                    <p><u>This line of text will render as underlined.</u></p>
-                    <p><small>This line of text is meant to be treated as fine print.</small></p>
-                    <p><strong>This line rendered as bold text.</strong></p>
-                    <p><em>This line rendered as italicized text.</em></p>
-                    
-                    <h5>Abbreviations</h5>
-                    <p><abbr title="attribute">attr</abbr></p>
-                    <p><abbr title="HyperText Markup Language" class="initialism">HTML</abbr></p>
-                  </div>
-                </div>
-              </div>
-
-              <div class="col-md-6">
-                <div class="x_panel">
-                  <div class="x_title">
-                    <h4>Text Utilities <small>Bootstrap 5 text classes</small></h4>
-                    <ul class="nav navbar-right panel_toolbox">
-                      <li><a class="collapse-link"><i class="fas fa-chevron-up"></i></a></li>
-                      <li><a class="btn-btn-close-link"><i class="fas fa-times"></i></a></li>
-                    </ul>
-                    <div class="clearfix"></div>
-                  </div>
-                  <div class="x_content">
-                    <h5>Text Colors</h5>
-                    <p class="text-primary">Primary text color</p>
-                    <p class="text-secondary">Secondary text color</p>
-                    <p class="text-success">Success text color</p>
-                    <p class="text-danger">Danger text color</p>
-                    <p class="text-warning">Warning text color</p>
-                    <p class="text-info">Info text color</p>
-                    <p class="text-light bg-dark p-2">Light text color</p>
-                    <p class="text-dark">Dark text color</p>
-                    <p class="text-muted">Muted text color</p>
-
-                    <h5>Text Alignment</h5>
-                    <p class="text-start">Left aligned text on all viewport sizes.</p>
-                    <p class="text-center">Center aligned text on all viewport sizes.</p>
-                    <p class="text-end">Right aligned text on all viewport sizes.</p>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <!-- Typography Examples Section -->
-            <div class="row mb-4">
-              <div class="col-md-12">
-                <div class="x_panel">
-                  <div class="x_title">
-                    <h4>Real-World Typography Examples <small>Practical usage demonstrations</small></h4>
-                    <ul class="nav navbar-right panel_toolbox">
-                      <li><a class="collapse-link"><i class="fas fa-chevron-up"></i></a></li>
-                      <li><a class="btn-btn-close-link"><i class="fas fa-times"></i></a></li>
-                    </ul>
-                    <div class="clearfix"></div>
-                  </div>
-                  <div class="x_content">
-                    <div class="row">
-                      <div class="col-md-8">
-                        <!-- Article Example -->
-                        <article class="mb-5">
-                          <header class="mb-4">
-                            <h1 class="display-4">The Future of Web Design</h1>
-                            <p class="lead text-muted">Exploring modern trends and best practices in contemporary web development</p>
-                            <div class="d-flex align-items-center text-muted small">
-                              <span class="me-3"><i class="fas fa-user me-1"></i> By Sarah Johnson</span>
-                              <span class="me-3"><i class="fas fa-calendar me-1"></i> March 15, 2032</span>
-                              <span><i class="fas fa-clock me-1"></i> 8 min read</span>
-                            </div>
-                          </header>
-
-                          <div class="article-content">
-                            <p class="lead">In the rapidly evolving landscape of web design, staying current with the latest trends and technologies is essential for creating engaging, accessible, and performant user experiences.</p>
-
-                            <h4>Design Principles That Matter</h4>
-                            <p>Modern web design is built on several foundational principles that guide successful projects. These include <strong>user-centered design</strong>, <em>accessibility-first thinking</em>, and <mark>performance optimization</mark>.</p>
-
-                            <h3>Key Considerations</h3>
-                            <ul class="list-unstyled">
-                              <li class="mb-2"><i class="fas fa-check text-success me-2"></i> Mobile-first responsive design</li>
-                              <li class="mb-2"><i class="fas fa-check text-success me-2"></i> Semantic HTML structure</li>
-                                                             <li class="mb-2"><i class="fas fa-check text-success me-2"></i> Progressive enhancement</li>
-                              <li class="mb-2"><i class="fas fa-check text-success me-2"></i> Performance budgets</li>
-                            </ul>
-
-                            <blockquote class="blockquote border-start border-4 border-primary ps-4 py-2 my-4">
-                              <p class="mb-2">"Design is not just what it looks like and feels like. Design is how it works."</p>
-                              <footer class="blockquote-footer">Steve Jobs</footer>
-                            </blockquote>
-
-                            <h3>Implementation Strategy</h3>
-                            <p>When implementing these principles, consider the following workflow:</p>
-                            <ol>
-                              <li><strong>Research and Discovery:</strong> Understanding user needs and business requirements</li>
-                              <li><strong>Design and Prototyping:</strong> Creating wireframes and interactive prototypes</li>
-                              <li><strong>Development:</strong> Building with modern frameworks and tools</li>
-                              <li><strong>Testing and Optimization:</strong> Continuous improvement based on user feedback</li>
-                            </ol>
-                          </div>
-                        </article>
-                      </div>
-
-                      <div class="col-md-4">
-                        <!-- Sidebar Example -->
-                        <aside>
-                          <div class="card mb-4">
-                            <div class="card-header">
-                              <h5 class="card-title mb-0">Quick Stats</h5>
-                            </div>
-                            <div class="card-body">
-                              <div class="mb-3">
-                                <div class="d-flex justify-content-between">
-                                  <span class="fw-semibold">Mobile Users</span>
-                                  <span class="badge bg-primary">68%</span>
-                                </div>
-                              </div>
-                              <div class="mb-3">
-                                <div class="d-flex justify-content-between">
-                                  <span class="fw-semibold">Page Load Time</span>
-                                  <span class="badge bg-success">2.3s</span>
-                                </div>
-                              </div>
-                              <div class="mb-3">
-                                <div class="d-flex justify-content-between">
-                                  <span class="fw-semibold">Accessibility Score</span>
-                                  <span class="badge bg-info">95/100</span>
-                                </div>
-                              </div>
-                            </div>
-                          </div>
-
-                          <div class="card">
-                            <div class="card-header">
-                              <h5 class="card-title mb-0">Related Resources</h5>
-                            </div>
-                            <div class="card-body">
-                              <ul class="list-unstyled mb-0">
-                                <li class="mb-2">
-                                  <a href="#" class="text-decoration-none">
-                                    <i class="fas fa-book me-2 text-primary"></i>
-                                    Web Design Best Practices
-                                  </a>
-                                <li class="mb-2">
-                                  <a href="#" class="text-decoration-none">
-                                    <i class="fas fa-code me-2 text-success"></i>
-                                    CSS Grid and Flexbox Guide
-                                  </a>
-                                <li class="mb-2">
-                                  <a href="#" class="text-decoration-none">
-                                    <i class="fas fa-mobile-alt me-2 text-warning"></i>
-                                    Mobile-First Design Patterns
-                                  </a>
-                                <li>
-                                  <a href="#" class="text-decoration-none">
-                                    <i class="fas fa-universal-access me-2 text-info"></i>
-                                    Accessibility Guidelines
-                                  </a>
-                              </ul>
-                            </div>
-                          </div>
-                        </aside>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <!-- Components Section -->
-            <div class="row mb-4">
-              <div class="col-md-6">
-                <div class="x_panel">
-                  <div class="x_title">
-                    <h4>Badges & Labels <small>Status indicators and tags</small></h4>
-                    <ul class="nav navbar-right panel_toolbox">
-                      <li><a class="collapse-link"><i class="fas fa-chevron-up"></i></a></li>
-                      <li><a class="btn-btn-close-link"><i class="fas fa-times"></i></a></li>
-                    </ul>
-                    <div class="clearfix"></div>
-                  </div>
-                  <div class="x_content">
-                    <h5>Standard Badges</h5>
-                    <div class="mb-3">
-                      <span class="badge bg-primary me-2">Primary</span>
-                      <span class="badge bg-secondary me-2">Secondary</span>
-                      <span class="badge bg-success me-2">Success</span>
-                      <span class="badge bg-danger me-2">Danger</span>
-                      <span class="badge bg-warning text-dark me-2">Warning</span>
-                      <span class="badge bg-info me-2">Info</span>
-                      <span class="badge bg-light text-dark me-2">Light</span>
-                      <span class="badge bg-dark">Dark</span>
+                    <div class="col-md-4 col-lg-4 col-sm-5">
+                      <h1>h1. Bootstrap heading</h1>
+                      <h2>h2. Bootstrap heading</h2>
+                      <h3>h3. Bootstrap heading</h3>
+                      <h4>h4. Bootstrap heading</h4>
+                      <h5>h5. Bootstrap heading</h5>
+                      <h6>h6. Bootstrap heading</h6>
                     </div>
 
-                    <h5>Rounded Pill Badges</h5>
-                    <div class="mb-3">
-                      <span class="badge rounded-pill bg-primary me-2">Primary</span>
-                      <span class="badge rounded-pill bg-success me-2">Success</span>
-                      <span class="badge rounded-pill bg-warning text-dark me-2">Warning</span>
-                      <span class="badge rounded-pill bg-danger">Danger</span>
-                    </div>
-
-                    <h5>Contextual Usage</h5>
-                    <div class="mb-3">
-                      <h6>Messages <span class="badge bg-secondary">4</span></h6>
-                      <h6>Notifications <span class="badge bg-danger">12</span></h6>
-                      <h6>Tasks <span class="badge bg-success">8</span></h6>
-                    </div>
-
-                    <h5>Status Indicators</h5>
-                    <div>
-                      <p class="mb-1">
-                        <span class="badge bg-success me-2">Online</span> System operational
-                      </p>
-                      <p class="mb-1">
-                        <span class="badge bg-warning text-dark me-2">Maintenance</span> Scheduled downtime
-                      </p>
-                      <p class="mb-1">
-                        <span class="badge bg-danger me-2">Offline</span> Service unavailable
-                      </p>
-                    </div>
-                  </div>
-                </div>
-              </div>
-
-              <div class="col-md-6">
-                <div class="x_panel">
-                  <div class="x_title">
-                    <h4>Lists & Content <small>Structured content examples</small></h4>
-                    <ul class="nav navbar-right panel_toolbox">
-                      <li><a class="collapse-link"><i class="fas fa-chevron-up"></i></a></li>
-                      <li><a class="btn-btn-close-link"><i class="fas fa-times"></i></a></li>
-                    </ul>
                     <div class="clearfix"></div>
-                  </div>
-                  <div class="x_content">
-                    <h5>Definition Lists</h5>
-                    <dl class="row">
-                      <dt class="col-sm-3">Frontend</dt>
-                      <dd class="col-sm-9">The user-facing part of a website or application</dd>
-                      
-                      <dt class="col-sm-3">Backend</dt>
-                      <dd class="col-sm-9">Server-side logic and database management</dd>
-                      
-                      <dt class="col-sm-3">API</dt>
-                      <dd class="col-sm-9">Application Programming Interface for data exchange</dd>
-                    </dl>
 
-                    <h5>Feature List</h5>
-                    <ul class="list-group list-group-flush">
-                      <li class="list-group-item d-flex justify-content-between align-items-center">
-                        Responsive Design
-                        <span class="badge bg-primary rounded-pill">✓</span>
-                      <li class="list-group-item d-flex justify-content-between align-items-center">
-                        Cross-browser Support
-                        <span class="badge bg-primary rounded-pill">✓</span>
-                      <li class="list-group-item d-flex justify-content-between align-items-center">
-                        SEO Optimized
-                        <span class="badge bg-success rounded-pill">✓</span>
-                      <li class="list-group-item d-flex justify-content-between align-items-center">
-                        PWA Ready
-                        <span class="badge bg-warning rounded-pill">Soon</span>
-                    </ul>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <!-- Code and Preformatted Text -->
-            <div class="row mb-4">
-              <div class="col-md-12">
-                <div class="x_panel">
-                  <div class="x_title">
-                    <h4>Code Examples <small>Inline and block code formatting</small></h4>
-                    <ul class="nav navbar-right panel_toolbox">
-                      <li><a class="collapse-link"><i class="fas fa-chevron-up"></i></a></li>
-                      <li><a class="btn-btn-close-link"><i class="fas fa-times"></i></a></li>
-                    </ul>
-                    <div class="clearfix"></div>
-                  </div>
-                  <div class="x_content">
-                    <div class="row">
-                      <div class="col-md-6">
-                        <h5>Inline Code</h5>
-                        
-                        <h5>Keyboard Input</h5>
-                        <p>Press <kbd>Ctrl</kbd> + <kbd>C</kbd> to copy and <kbd>Ctrl</kbd> + <kbd>V</kbd> to paste.</p>
-                        
-                        <h5>Sample Output</h5>
-                        <samp>This text is meant to be treated as sample output from a computer program.</samp>
-                      </div>
-                      <div class="col-md-6">
-                        <h5>Code Block</h5>
-                        <pre><code>function greetUser(name) {
-  if (!name) {
-    throw new Error('Name is required');
-  }
-  
-  return `Hello, ${name}! Welcome to our application.`;
-}
-
-// Usage example
-const message = greetUser('John Doe');
-                      </div>
+                    <div class="col-md-12">
+                      <h4>Labels and badges</h4>
+                      <span class="label label-default">Default</span>
+                      <span class="label label-primary">Primary</span>
+                      <span class="label label-success">Success</span>
+                      <span class="label label-info">Info</span>
+                      <span class="label label-warning">Warning</span>
+                      <span class="label label-danger">Danger</span>
+                      <span class="badge bg-green">42</span>
                     </div>
                   </div>
                 </div>
@@ -640,14 +358,25 @@ const message = greetUser('John Doe');
 
         <!-- footer content -->
         <footer>
-          <div class="float-end">
+          <div class="pull-right">
             Gentelella - Bootstrap Admin Template by <a href="https://colorlib.com">Colorlib</a>
           </div>
           <div class="clearfix"></div>
         </footer>
         <!-- /footer content -->
       </div>
-    </div>    <!-- Compiled JavaScript (includes jQuery, Bootstrap, and all vendor scripts) -->
-    
+    </div>
+
+    <!-- jQuery -->
+    <script src="../vendors/jquery/dist/jquery.min.js"></script>
+    <!-- Bootstrap -->
+    <script src="../vendors/bootstrap/dist/js/bootstrap.min.js"></script>
+    <!-- FastClick -->
+    <script src="../vendors/fastclick/lib/fastclick.js"></script>
+    <!-- NProgress -->
+    <script src="../vendors/nprogress/nprogress.js"></script>
+
+    <!-- Custom Theme Scripts -->
+    <script src="../build/js/custom.min.js"></script>
   </body>
 </html>

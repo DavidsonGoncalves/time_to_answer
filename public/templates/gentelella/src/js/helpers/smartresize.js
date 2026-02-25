@@ -1,66 +1,35 @@
 /**
- * Modern SmartResize - jQuery-free version
- * Debounced resize event handler for better performance
+ * Resize function without multiple trigger
+ * 
+ * Usage:
+ * $(window).smartresize(function(){  
+ *     // code here
+ * });
  */
+(function($,sr){
+    // debouncing function from John Hann
+    // http://unscriptable.com/index.php/2009/03/20/debouncing-javascript-methods/
+    var debounce = function (func, threshold, execAsap) {
+      var timeout;
 
-// Import development logger
-import logger from '../../utils/logger.js';
+        return function debounced () {
+            var obj = this, args = arguments;
+            function delayed () {
+                if (!execAsap)
+                    func.apply(obj, args); 
+                timeout = null; 
+            }
 
-// Debounce function to limit resize event frequency
-function debounce(func, wait = 250, immediate = false) {
-  let timeout;
-  return function executedFunction(...args) {
-    const later = () => {
-      timeout = null;
-      if (!immediate) {
-        func(...args);
-      }
+            if (timeout)
+                clearTimeout(timeout);
+            else if (execAsap)
+                func.apply(obj, args);
+
+            timeout = setTimeout(delayed, threshold || 100); 
+        };
     };
-    const callNow = immediate && !timeout;
-    clearTimeout(timeout);
-    timeout = setTimeout(later, wait);
-    if (callNow) {
-      func(...args);
-    }
-  };
-}
 
-// Smart resize functionality
-const smartResize = {
-  handlers: new Set(),
+    // smartresize 
+    jQuery.fn[sr] = function(fn){  return fn ? this.bind('resize', debounce(fn)) : this.trigger(sr); };
 
-  // Add a resize handler
-  add(handler, wait = 250) {
-    const debouncedHandler = debounce(handler, wait);
-    this.handlers.add(debouncedHandler);
-    window.addEventListener('resize', debouncedHandler);
-    return debouncedHandler;
-  },
-
-  // Remove a resize handler
-  remove(handler) {
-    window.removeEventListener('resize', handler);
-    this.handlers.delete(handler);
-  },
-
-  // Clear all handlers
-  clear() {
-    this.handlers.forEach(handler => {
-      window.removeEventListener('resize', handler);
-    });
-    this.handlers.clear();
-  }
-};
-
-// Extend Window prototype for jQuery-like API
-if (!window.smartResize) {
-  window.smartResize = smartResize;
-}
-
-// Also provide a simple function for direct use
-window.addSmartResize = (handler, wait) => smartResize.add(handler, wait);
-window.removeSmartResize = handler => smartResize.remove(handler);
-
-logger.log('Modern smart resize initialized (jQuery-free)');
-
-export default smartResize;
+})(jQuery,'smartresize');

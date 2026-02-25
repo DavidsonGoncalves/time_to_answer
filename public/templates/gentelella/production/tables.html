@@ -4,19 +4,31 @@
     <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
     <!-- Meta, title, CSS, favicons, etc. -->
     <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <link rel="icon" href="images/favicon.ico" type="image/ico" />
 
-    <title>Tables | Gentelella Admin Template</title>
+    <title>Gentelella Alela! | </title>
+
+    <!-- Bootstrap -->
+    <link href="../vendors/bootstrap/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link href="../vendors/font-awesome/css/font-awesome.min.css" rel="stylesheet">
+    <!-- NProgress -->
+    <link href="../vendors/nprogress/nprogress.css" rel="stylesheet">
+    <!-- iCheck -->
+   <link href="../vendors/iCheck/skins/flat/green.css" rel="stylesheet">
+
+    <!-- Custom Theme Style -->
+    <link href="../build/css/custom.min.css" rel="stylesheet">
   </head>
 
   <body class="nav-md">
     <div class="container body">
       <div class="main_container">
-        <aside class="col-md-3 left_col" aria-label="Sidebar navigation">
+        <div class="col-md-3 left_col">
           <div class="left_col scroll-view">
-            <div class="navbar nav_title border-0">
-              <a href="index.html" class="site_title"><img src="images/logo.svg" alt="Gentelella Alela!" class="logo-full logo-main" loading="lazy"><img src="images/logo-icon.svg" alt="Gentelella" class="logo-icon" loading="lazy"></a>
+            <div class="navbar nav_title" style="border: 0;">
+              <a href="index.html" class="site_title"><i class="fa fa-paw"></i> <span>Gentelella Alela!</span></a>
             </div>
 
             <div class="clearfix"></div>
@@ -24,11 +36,11 @@
             <!-- menu profile quick info -->
             <div class="profile clearfix">
               <div class="profile_pic">
-                <img src="images/img.jpg" alt="User profile photo" class="img-circle profile_img" loading="lazy">
+                <img src="images/img.jpg" alt="..." class="img-circle profile_img">
               </div>
               <div class="profile_info">
                 <span>Welcome,</span>
-                <h4>John Doe</h4>
+                <h2>John Doe</h2>
               </div>
             </div>
             <!-- /menu profile quick info -->
@@ -40,15 +52,14 @@
               <div class="menu_section">
                 <h3>General</h3>
                 <ul class="nav side-menu">
-                  <li><a href="https://dashboardpack.com/?utm_source=gentelella&utm_medium=sidebar&utm_campaign=premium" target="_blank"><i class="bi bi-stars"></i> Go Pro <span class="badge bg-warning">Pro</span></a></li>
-                  <li><a><i class="bi bi-house"></i> Home <span class="bi bi-chevron-down"></span></a>
+                  <li><a><i class="fa fa-home"></i> Home <span class="fa fa-chevron-down"></span></a>
                     <ul class="nav child_menu">
-                      <li><a href="index.html">Dashboard 1</a></li>
-                      <li><a href="index2.html">Dashboard 2</a></li>
-                      <li><a href="index3.html">Dashboard 3</a></li>
-                      <li><a href="index4.html">Dashboard 4</a></li>
+                      <li><a href="index.html">Dashboard</a></li>
+                      <li><a href="index2.html">Dashboard2</a></li>
+                      <li><a href="index3.html">Dashboard3</a></li>
                     </ul>
-                  <li><a><i class="bi bi-pencil-square"></i> Forms <span class="bi bi-chevron-down"></span></a>
+                  </li>
+                  <li><a><i class="fa fa-edit"></i> Forms <span class="fa fa-chevron-down"></span></a>
                     <ul class="nav child_menu">
                       <li><a href="form.html">General Form</a></li>
                       <li><a href="form_advanced.html">Advanced Components</a></li>
@@ -57,39 +68,47 @@
                       <li><a href="form_upload.html">Form Upload</a></li>
                       <li><a href="form_buttons.html">Form Buttons</a></li>
                     </ul>
-                  <li><a><i class="bi bi-display"></i> UI Elements <span class="badge bg-danger">Hot</span> <span class="bi bi-chevron-down"></span></a>
+                  </li>
+                  <li><a><i class="fa fa-desktop"></i> UI Elements <span class="fa fa-chevron-down"></span></a>
                     <ul class="nav child_menu">
                       <li><a href="general_elements.html">General Elements</a></li>
                       <li><a href="media_gallery.html">Media Gallery</a></li>
                       <li><a href="typography.html">Typography</a></li>
                       <li><a href="icons.html">Icons</a></li>
+                      <li><a href="glyphicons.html">Glyphicons</a></li>
                       <li><a href="widgets.html">Widgets</a></li>
                       <li><a href="invoice.html">Invoice</a></li>
                       <li><a href="inbox.html">Inbox</a></li>
                       <li><a href="calendar.html">Calendar</a></li>
                     </ul>
-                  <li><a><i class="bi bi-table"></i> Tables <span class="bi bi-chevron-down"></span></a>
+                  </li>
+                  <li><a><i class="fa fa-table"></i> Tables <span class="fa fa-chevron-down"></span></a>
                     <ul class="nav child_menu">
                       <li><a href="tables.html">Tables</a></li>
                       <li><a href="tables_dynamic.html">Table Dynamic</a></li>
                     </ul>
-                  <li><a><i class="bi bi-bar-chart"></i> Data Presentation <span class="badge bg-success">New</span> <span class="bi bi-chevron-down"></span></a>
+                  </li>
+                  <li><a><i class="fa fa-bar-chart-o"></i> Data Presentation <span class="fa fa-chevron-down"></span></a>
                     <ul class="nav child_menu">
-                      <li><a href="chartjs.html">Chart.js</a></li>
-                      <li><a href="echarts.html">ECharts <span class="badge bg-info">Updated</span></a></li>
+                      <li><a href="chartjs.html">Chart JS</a></li>
+                      <li><a href="chartjs2.html">Chart JS2</a></li>
+                      <li><a href="morisjs.html">Moris JS</a></li>
+                      <li><a href="echarts.html">ECharts</a></li>
                       <li><a href="other_charts.html">Other Charts</a></li>
                     </ul>
-                  <li><a><i class="bi bi-layout-split"></i>Layouts <span class="bi bi-chevron-down"></span></a>
+                  </li>
+                  <li><a><i class="fa fa-clone"></i>Layouts <span class="fa fa-chevron-down"></span></a>
                     <ul class="nav child_menu">
                       <li><a href="fixed_sidebar.html">Fixed Sidebar</a></li>
                       <li><a href="fixed_footer.html">Fixed Footer</a></li>
                     </ul>
+                  </li>
                 </ul>
               </div>
               <div class="menu_section">
                 <h3>Live On</h3>
                 <ul class="nav side-menu">
-                  <li><a><i class="bi bi-file-earmark-text"></i> Additional Pages <span class="bi bi-chevron-down"></span></a>
+                  <li><a><i class="fa fa-bug"></i> Additional Pages <span class="fa fa-chevron-down"></span></a>
                     <ul class="nav child_menu">
                       <li><a href="e_commerce.html">E-commerce</a></li>
                       <li><a href="projects.html">Projects</a></li>
@@ -97,7 +116,8 @@
                       <li><a href="contacts.html">Contacts</a></li>
                       <li><a href="profile.html">Profile</a></li>
                     </ul>
-                  <li><a><i class="bi bi-window-stack"></i> Extras <span class="bi bi-chevron-down"></span></a>
+                  </li>
+                  <li><a><i class="fa fa-windows"></i> Extras <span class="fa fa-chevron-down"></span></a>
                     <ul class="nav child_menu">
                       <li><a href="page_403.html">403 Error</a></li>
                       <li><a href="page_404.html">404 Error</a></li>
@@ -106,36 +126,44 @@
                       <li><a href="login.html">Login Page</a></li>
                       <li><a href="pricing_tables.html">Pricing Tables</a></li>
                     </ul>
-                  <li><a><i class="bi bi-diagram-3"></i> Multilevel Menu <span class="bi bi-chevron-down"></span></a>
+                  </li>
+                  <li><a><i class="fa fa-sitemap"></i> Multilevel Menu <span class="fa fa-chevron-down"></span></a>
                     <ul class="nav child_menu">
-                        <li><a href="#level1_1">Level One</a></li>
-                        <li><a>Level One<span class="bi bi-chevron-down"></span></a>
+                        <li><a href="#level1_1">Level One</a>
+                        <li><a>Level One<span class="fa fa-chevron-down"></span></a>
                           <ul class="nav child_menu">
                             <li class="sub_menu"><a href="level2.html">Level Two</a>
+                            </li>
                             <li><a href="#level2_1">Level Two</a>
+                            </li>
                             <li><a href="#level2_2">Level Two</a>
+                            </li>
                           </ul>
-                        <li><a href="#level1_2">Level One</a></li>
+                        </li>
+                        <li><a href="#level1_2">Level One</a>
+                        </li>
                     </ul>
-                  <li><a href="landing.html"><i class="bi bi-laptop"></i> Landing Page <span class="badge bg-info">Updated</span></a></li>
+                  </li>                  
+                  <li><a href="javascript:void(0)"><i class="fa fa-laptop"></i> Landing Page <span class="label label-success pull-right">Coming Soon</span></a></li>
                 </ul>
               </div>
+
             </div>
             <!-- /sidebar menu -->
 
             <!-- /menu footer buttons -->
             <div class="sidebar-footer hidden-small">
-              <a data-bs-toggle="tooltip" data-bs-placement="top" title="Settings">
-                <span class="fas fa-cog" aria-hidden="true"></span>
+              <a data-toggle="tooltip" data-placement="top" title="Settings">
+                <span class="glyphicon glyphicon-cog" aria-hidden="true"></span>
               </a>
-              <a data-bs-toggle="tooltip" data-bs-placement="top" title="FullScreen">
-                <span class="fas fa-expand" aria-hidden="true"></span>
+              <a data-toggle="tooltip" data-placement="top" title="FullScreen">
+                <span class="glyphicon glyphicon-fullscreen" aria-hidden="true"></span>
               </a>
-              <a data-bs-toggle="tooltip" data-bs-placement="top" title="Lock">
-                <span class="fas fa-eye-slash" aria-hidden="true"></span>
+              <a data-toggle="tooltip" data-placement="top" title="Lock">
+                <span class="glyphicon glyphicon-eye-close" aria-hidden="true"></span>
               </a>
-              <a data-bs-toggle="tooltip" data-bs-placement="top" title="Logout" href="login.html">
-                <span class="fas fa-power-off" aria-hidden="true"></span>
+              <a data-toggle="tooltip" data-placement="top" title="Logout" href="login.html">
+                <span class="glyphicon glyphicon-off" aria-hidden="true"></span>
               </a>
             </div>
             <!-- /menu footer buttons -->
@@ -144,768 +172,548 @@
 
         <!-- top navigation -->
         <div class="top_nav">
-            <div class="nav_menu d-flex align-items-center justify-content-between">
-                <div class="nav toggle">
-                  <a id="menu_toggle"><i class="fas fa-bars"></i></a>
-                </div>
-                <nav class="nav navbar-nav ms-auto">
-                <ul class="navbar-right d-flex align-items-center gap-3 pe-3">
-                <li class="nav-item dropdown">
-                    <a href="#" role="button" class="dropdown-toggle info-number" id="navbarDropdown1" data-bs-toggle="dropdown" aria-expanded="false">
-                      <i class="fas fa-envelope"></i>
-                      <span class="badge bg-success">6</span>
-                    </a>
-                    <ul class="dropdown-menu dropdown-menu-end list-unstyled msg_list dropdown-menu-lg" role="menu" aria-labelledby="navbarDropdown1">
-                      <li class="nav-item">
-                        <a class="dropdown-item">
-                          <span class="image"><img src="images/img.jpg" alt="Profile Image" /></span>
-                          <span>
-                            <span>John Smith</span>
-                            <span class="time">3 mins ago</span>
-                          </span>
-                          <span class="message">
-                            Film festivals used to be do-or-die moments for movie makers. They were where...
-                          </span>
-                        </a>
-                      <li class="nav-item">
-                        <a class="dropdown-item">
-                          <span class="image"><img src="images/img.jpg" alt="Profile Image" /></span>
-                          <span>
-                            <span>John Smith</span>
-                            <span class="time">3 mins ago</span>
-                          </span>
-                          <span class="message">
-                            Film festivals used to be do-or-die moments for movie makers. They were where...
-                          </span>
-                        </a>
-                      <li class="nav-item">
-                        <div class="text-center">
-                          <a class="dropdown-item">
-                            <strong>See All Alerts</strong>
-                            <i class="fas fa-angle-right"></i>
-                          </a>
-                        </div>
-                    </ul>
+          <div class="nav_menu">
+            <nav>
+              <div class="nav toggle">
+                <a id="menu_toggle"><i class="fa fa-bars"></i></a>
+              </div>
+
+              <ul class="nav navbar-nav navbar-right">
+                <li class="">
+                  <a href="javascript:;" class="user-profile dropdown-toggle" data-toggle="dropdown" aria-expanded="false">
+                    <img src="images/img.jpg" alt="">John Doe
+                    <span class=" fa fa-angle-down"></span>
+                  </a>
+                  <ul class="dropdown-menu dropdown-usermenu pull-right">
+                    <li><a href="javascript:;"> Profile</a></li>
+                    <li>
+                      <a href="javascript:;">
+                        <span class="badge bg-red pull-right">50%</span>
+                        <span>Settings</span>
+                      </a>
+                    </li>
+                    <li><a href="javascript:;">Help</a></li>
+                    <li><a href="login.html"><i class="fa fa-sign-out pull-right"></i> Log Out</a></li>
+                  </ul>
                 </li>
-                <li class="nav-item dropdown">
-                    <a href="#" role="button" class="user-profile dropdown-toggle" aria-haspopup="true" id="navbarDropdown" data-bs-toggle="dropdown" aria-expanded="false">
-                      <img src="images/img.jpg" alt="">John Doe
-                    </a>
-                    <div class="dropdown-menu dropdown-menu-end dropdown-usermenu dropdown-menu-sm" aria-labelledby="navbarDropdown">
-                      <a class="dropdown-item"  href="#" role="button"> Profile</a>
-                        <a class="dropdown-item"  href="#" role="button">
-                          <span class="badge bg-danger float-end">50%</span>
-                          <span>Settings</span>
+
+                <li role="presentation" class="dropdown">
+                  <a href="javascript:;" class="dropdown-toggle info-number" data-toggle="dropdown" aria-expanded="false">
+                    <i class="fa fa-envelope-o"></i>
+                    <span class="badge bg-green">6</span>
+                  </a>
+                  <ul id="menu1" class="dropdown-menu list-unstyled msg_list" role="menu">
+                    <li>
+                      <a>
+                        <span class="image"><img src="images/img.jpg" alt="Profile Image" /></span>
+                        <span>
+                          <span>John Smith</span>
+                          <span class="time">3 mins ago</span>
+                        </span>
+                        <span class="message">
+                          Film festivals used to be do-or-die moments for movie makers. They were where...
+                        </span>
+                      </a>
+                    </li>
+                    <li>
+                      <a>
+                        <span class="image"><img src="images/img.jpg" alt="Profile Image" /></span>
+                        <span>
+                          <span>John Smith</span>
+                          <span class="time">3 mins ago</span>
+                        </span>
+                        <span class="message">
+                          Film festivals used to be do-or-die moments for movie makers. They were where...
+                        </span>
+                      </a>
+                    </li>
+                    <li>
+                      <a>
+                        <span class="image"><img src="images/img.jpg" alt="Profile Image" /></span>
+                        <span>
+                          <span>John Smith</span>
+                          <span class="time">3 mins ago</span>
+                        </span>
+                        <span class="message">
+                          Film festivals used to be do-or-die moments for movie makers. They were where...
+                        </span>
+                      </a>
+                    </li>
+                    <li>
+                      <a>
+                        <span class="image"><img src="images/img.jpg" alt="Profile Image" /></span>
+                        <span>
+                          <span>John Smith</span>
+                          <span class="time">3 mins ago</span>
+                        </span>
+                        <span class="message">
+                          Film festivals used to be do-or-die moments for movie makers. They were where...
+                        </span>
+                      </a>
+                    </li>
+                    <li>
+                      <div class="text-center">
+                        <a>
+                          <strong>See All Alerts</strong>
+                          <i class="fa fa-angle-right"></i>
                         </a>
-                    <a class="dropdown-item"  href="#" role="button">Help</a>
-                      <a class="dropdown-item"  href="login.html"><i class="fas fa-sign-out-alt float-end"></i> Log Out</a>
-                    </div>
+                      </div>
+                    </li>
+                  </ul>
                 </li>
               </ul>
-                </nav>
-            </div>
+            </nav>
+          </div>
         </div>
         <!-- /top navigation -->
 
         <!-- page content -->
-        <main class="right_col" role="main" aria-label="Main content">
+        <div class="right_col" role="main">
           <div class="">
             <div class="page-title">
               <div class="title_left">
-                <h3>Tables <small>Basic and advanced table styles with Bootstrap 5</small></h3>
+                <h3>Tables <small>Some examples to get you started</small></h3>
               </div>
 
               <div class="title_right">
-                          <div class="col-md-5 col-sm-5 mb-3 float-end top_search">
-            <div class="input-group search-bar-fix">
-              <input type="text" class="form-control" placeholder="Search for...">
-              <button class="btn btn-outline-secondary" type="button">
-                <i class="fas fa-search"></i>
-              </button>
-            </div>
-          </div>
+                <div class="col-md-5 col-sm-5 col-xs-12 form-group pull-right top_search">
+                  <div class="input-group">
+                    <input type="text" class="form-control" placeholder="Search for...">
+                    <span class="input-group-btn">
+                      <button class="btn btn-default" type="button">Go!</button>
+                    </span>
+                  </div>
+                </div>
               </div>
             </div>
 
             <div class="clearfix"></div>
 
-            <!-- Basic Table Example -->
             <div class="row">
-              <div class="col-md-6 col-sm-12">
+              <div class="col-md-6 col-sm-6 col-xs-12">
                 <div class="x_panel">
                   <div class="x_title">
-                    <h4>Basic Table <small>Simple Bootstrap 5 table</small></h4>
+                    <h2>Basic Tables <small>basic table subtitle</small></h2>
                     <ul class="nav navbar-right panel_toolbox">
-                      <li><a class="collapse-link"><i class="fas fa-chevron-up"></i></a></li>
-                      <li><a class="btn-btn-close-link"><i class="fas fa-times"></i></a></li>
+                      <li><a class="collapse-link"><i class="fa fa-chevron-up"></i></a>
+                      </li>
+                      <li class="dropdown">
+                        <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-expanded="false"><i class="fa fa-wrench"></i></a>
+                        <ul class="dropdown-menu" role="menu">
+                          <li><a href="#">Settings 1</a>
+                          </li>
+                          <li><a href="#">Settings 2</a>
+                          </li>
+                        </ul>
+                      </li>
+                      <li><a class="close-link"><i class="fa fa-close"></i></a>
+                      </li>
                     </ul>
                     <div class="clearfix"></div>
                   </div>
                   <div class="x_content">
-                    <p class="text-muted mb-3">A simple table with basic styling.</p>
+
                     <table class="table">
                       <thead>
                         <tr>
-                          <th>Name</th>
-                          <th>Position</th>
-                          <th>Department</th>
+                          <th>#</th>
+                          <th>First Name</th>
+                          <th>Last Name</th>
+                          <th>Username</th>
                         </tr>
                       </thead>
                       <tbody>
                         <tr>
-                          <td>John Doe</td>
-                          <td>Software Engineer</td>
-                          <td>Development</td>
+                          <th scope="row">1</th>
+                          <td>Mark</td>
+                          <td>Otto</td>
+                          <td>@mdo</td>
                         </tr>
                         <tr>
-                          <td>Jane Smith</td>
-                          <td>Project Manager</td>
-                          <td>Management</td>
+                          <th scope="row">2</th>
+                          <td>Jacob</td>
+                          <td>Thornton</td>
+                          <td>@fat</td>
                         </tr>
                         <tr>
-                          <td>Bob Johnson</td>
-                          <td>Designer</td>
-                          <td>Design</td>
-                        </tr>
-                        <tr>
-                          <td>Alice Brown</td>
-                          <td>QA Engineer</td>
-                          <td>Testing</td>
+                          <th scope="row">3</th>
+                          <td>Larry</td>
+                          <td>the Bird</td>
+                          <td>@twitter</td>
                         </tr>
                       </tbody>
                     </table>
+
                   </div>
                 </div>
               </div>
 
-              <div class="col-md-6 col-sm-12">
+
+              <div class="col-md-6 col-sm-6 col-xs-12">
                 <div class="x_panel">
                   <div class="x_title">
-                    <h4>Striped Table <small>Zebra striping</small></h4>
+                    <h2>Stripped table <small>Stripped table subtitle</small></h2>
                     <ul class="nav navbar-right panel_toolbox">
-                      <li><a class="collapse-link"><i class="fas fa-chevron-up"></i></a></li>
-                      <li><a class="btn-btn-close-link"><i class="fas fa-times"></i></a></li>
+                      <li><a class="collapse-link"><i class="fa fa-chevron-up"></i></a>
+                      </li>
+                      <li class="dropdown">
+                        <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-expanded="false"><i class="fa fa-wrench"></i></a>
+                        <ul class="dropdown-menu" role="menu">
+                          <li><a href="#">Settings 1</a>
+                          </li>
+                          <li><a href="#">Settings 2</a>
+                          </li>
+                        </ul>
+                      </li>
+                      <li><a class="close-link"><i class="fa fa-close"></i></a>
+                      </li>
                     </ul>
                     <div class="clearfix"></div>
                   </div>
                   <div class="x_content">
-                    <p class="text-muted mb-3">Table with alternating row colors.</p>
+
                     <table class="table table-striped">
                       <thead>
                         <tr>
-                          <th>Product</th>
-                          <th>Price</th>
-                          <th>Stock</th>
+                          <th>#</th>
+                          <th>First Name</th>
+                          <th>Last Name</th>
+                          <th>Username</th>
                         </tr>
                       </thead>
                       <tbody>
                         <tr>
-                          <td>Laptop</td>
-                          <td>$999.99</td>
-                          <td>25</td>
+                          <th scope="row">1</th>
+                          <td>Mark</td>
+                          <td>Otto</td>
+                          <td>@mdo</td>
                         </tr>
                         <tr>
-                          <td>Mouse</td>
-                          <td>$29.99</td>
-                          <td>150</td>
+                          <th scope="row">2</th>
+                          <td>Jacob</td>
+                          <td>Thornton</td>
+                          <td>@fat</td>
                         </tr>
                         <tr>
-                          <td>Keyboard</td>
-                          <td>$79.99</td>
-                          <td>80</td>
-                        </tr>
-                        <tr>
-                          <td>Monitor</td>
-                          <td>$299.99</td>
-                          <td>45</td>
+                          <th scope="row">3</th>
+                          <td>Larry</td>
+                          <td>the Bird</td>
+                          <td>@twitter</td>
                         </tr>
                       </tbody>
                     </table>
-                  </div>
-                </div>
-              </div>
-            </div>
 
-            <!-- Bordered and Hover Tables -->
-            <div class="row">
-              <div class="col-md-6 col-sm-12">
-                <div class="x_panel">
-                  <div class="x_title">
-                    <h4>Bordered Table <small>With borders</small></h4>
-                    <ul class="nav navbar-right panel_toolbox">
-                      <li><a class="collapse-link"><i class="fas fa-chevron-up"></i></a></li>
-                      <li><a class="btn-btn-close-link"><i class="fas fa-times"></i></a></li>
-                    </ul>
-                    <div class="clearfix"></div>
-                  </div>
-                  <div class="x_content">
-                    <p class="text-muted mb-3">Table with borders around cells.</p>
-                    <table class="table table-bordered">
-                      <thead class="table-light">
-                        <tr>
-                          <th>Order ID</th>
-                          <th>Customer</th>
-                          <th>Status</th>
-                        </tr>
-                      </thead>
-                      <tbody>
-                        <tr>
-                          <td>#ORD-001</td>
-                          <td>Michael Smith</td>
-                          <td><span class="badge bg-success">Completed</span></td>
-                        </tr>
-                        <tr>
-                          <td>#ORD-002</td>
-                          <td>Sarah Wilson</td>
-                          <td><span class="badge bg-warning">Pending</span></td>
-                        </tr>
-                        <tr>
-                          <td>#ORD-003</td>
-                          <td>David Johnson</td>
-                          <td><span class="badge bg-danger">Cancelled</span></td>
-                        </tr>
-                      </tbody>
-                    </table>
                   </div>
                 </div>
               </div>
 
-              <div class="col-md-6 col-sm-12">
-                <div class="x_panel">
-                  <div class="x_title">
-                    <h4>Hoverable Table <small>Hover effects</small></h4>
-                    <ul class="nav navbar-right panel_toolbox">
-                      <li><a class="collapse-link"><i class="fas fa-chevron-up"></i></a></li>
-                      <li><a class="btn-btn-close-link"><i class="fas fa-times"></i></a></li>
-                    </ul>
-                    <div class="clearfix"></div>
-                  </div>
-                  <div class="x_content">
-                    <p class="text-muted mb-3">Table rows highlight on hover.</p>
-                    <table class="table table-hover">
-                      <thead class="table-dark">
-                        <tr>
-                          <th>Task</th>
-                          <th>Assignee</th>
-                          <th>Priority</th>
-                        </tr>
-                      </thead>
-                      <tbody>
-                        <tr>
-                          <td>Fix login bug</td>
-                          <td>John Doe</td>
-                          <td><span class="badge bg-danger">High</span></td>
-                        </tr>
-                        <tr>
-                          <td>Update documentation</td>
-                          <td>Jane Smith</td>
-                          <td><span class="badge bg-warning">Medium</span></td>
-                        </tr>
-                        <tr>
-                          <td>Code review</td>
-                          <td>Bob Wilson</td>
-                          <td><span class="badge bg-info">Low</span></td>
-                        </tr>
-                      </tbody>
-                    </table>
-                  </div>
-                </div>
-              </div>
-            </div>
+              <div class="clearfix"></div>
 
-            <!-- Advanced DataTable Example -->
-            <div class="row">
-              <div class="col-md-12 col-sm-12">
+              <div class="col-md-6 col-sm-6 col-xs-12">
                 <div class="x_panel">
                   <div class="x_title">
-                    <h4>Advanced DataTable <small>Sortable, searchable, and paginated</small></h4>
+                    <h2>Hover rows <small>Try hovering over the rows</small></h2>
                     <ul class="nav navbar-right panel_toolbox">
-                      <li><a class="collapse-link"><i class="fas fa-chevron-up"></i></a></li>
+                      <li><a class="collapse-link"><i class="fa fa-chevron-up"></i></a>
+                      </li>
                       <li class="dropdown">
-                        <a href="#" class="dropdown-toggle" data-bs-toggle="dropdown" role="button" aria-expanded="false"><i class="fas fa-wrench"></i></a>
-                        <div class="dropdown-menu" aria-labelledby="dropdownMenuButton">
-                            <a class="dropdown-item" href="#"><i class="fas fa-download me-2"></i>Export CSV</a>
-                            <a class="dropdown-item" href="#"><i class="fas fa-file-pdf me-2"></i>Export PDF</a>
-                            <a class="dropdown-item" href="#"><i class="fas fa-print me-2"></i>Print Table</a>
-                        </div>
-                      <li><a class="btn-btn-close-link"><i class="fas fa-times"></i></a></li>
+                        <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-expanded="false"><i class="fa fa-wrench"></i></a>
+                        <ul class="dropdown-menu" role="menu">
+                          <li><a href="#">Settings 1</a>
+                          </li>
+                          <li><a href="#">Settings 2</a>
+                          </li>
+                        </ul>
+                      </li>
+                      <li><a class="close-link"><i class="fa fa-close"></i></a>
+                      </li>
+                    </ul>
+                    <div class="clearfix"></div>
+                  </div>
+                  <div class="x_content">
+                    <table class="table table-hover">
+                      <thead>
+                        <tr>
+                          <th>#</th>
+                          <th>First Name</th>
+                          <th>Last Name</th>
+                          <th>Username</th>
+                        </tr>
+                      </thead>
+                      <tbody>
+                        <tr>
+                          <th scope="row">1</th>
+                          <td>Mark</td>
+                          <td>Otto</td>
+                          <td>@mdo</td>
+                        </tr>
+                        <tr>
+                          <th scope="row">2</th>
+                          <td>Jacob</td>
+                          <td>Thornton</td>
+                          <td>@fat</td>
+                        </tr>
+                        <tr>
+                          <th scope="row">3</th>
+                          <td>Larry</td>
+                          <td>the Bird</td>
+                          <td>@twitter</td>
+                        </tr>
+                      </tbody>
+                    </table>
+
+                  </div>
+                </div>
+              </div>
+
+
+              <div class="col-md-6 col-sm-6 col-xs-12">
+                <div class="x_panel">
+                  <div class="x_title">
+                    <h2>Boardered table <small>Bordered table subtitle</small></h2>
+                    <ul class="nav navbar-right panel_toolbox">
+                      <li><a class="collapse-link"><i class="fa fa-chevron-up"></i></a>
+                      </li>
+                      <li class="dropdown">
+                        <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-expanded="false"><i class="fa fa-wrench"></i></a>
+                        <ul class="dropdown-menu" role="menu">
+                          <li><a href="#">Settings 1</a>
+                          </li>
+                          <li><a href="#">Settings 2</a>
+                          </li>
+                        </ul>
+                      </li>
+                      <li><a class="close-link"><i class="fa fa-close"></i></a>
+                      </li>
+                    </ul>
+                    <div class="clearfix"></div>
+                  </div>
+                  <div class="x_content">
+
+                    <table class="table table-bordered">
+                      <thead>
+                        <tr>
+                          <th>#</th>
+                          <th>First Name</th>
+                          <th>Last Name</th>
+                          <th>Username</th>
+                        </tr>
+                      </thead>
+                      <tbody>
+                        <tr>
+                          <th scope="row">1</th>
+                          <td>Mark</td>
+                          <td>Otto</td>
+                          <td>@mdo</td>
+                        </tr>
+                        <tr>
+                          <th scope="row">2</th>
+                          <td>Jacob</td>
+                          <td>Thornton</td>
+                          <td>@fat</td>
+                        </tr>
+                        <tr>
+                          <th scope="row">3</th>
+                          <td>Larry</td>
+                          <td>the Bird</td>
+                          <td>@twitter</td>
+                        </tr>
+                      </tbody>
+                    </table>
+
+                  </div>
+                </div>
+              </div>
+
+              <div class="clearfix"></div>
+
+              <div class="col-md-12 col-sm-12 col-xs-12">
+                <div class="x_panel">
+                  <div class="x_title">
+                    <h2>Table design <small>Custom design</small></h2>
+                    <ul class="nav navbar-right panel_toolbox">
+                      <li><a class="collapse-link"><i class="fa fa-chevron-up"></i></a>
+                      </li>
+                      <li class="dropdown">
+                        <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-expanded="false"><i class="fa fa-wrench"></i></a>
+                        <ul class="dropdown-menu" role="menu">
+                          <li><a href="#">Settings 1</a>
+                          </li>
+                          <li><a href="#">Settings 2</a>
+                          </li>
+                        </ul>
+                      </li>
+                      <li><a class="close-link"><i class="fa fa-close"></i></a>
+                      </li>
                     </ul>
                     <div class="clearfix"></div>
                   </div>
 
                   <div class="x_content">
-                    <div class="alert alert-info" role="alert">
-                      <i class="fas fa-info-circle me-1"></i>
-                      <strong>DataTables Features:</strong> This table demonstrates sorting, searching, pagination, and responsive design. 
-                      For more advanced DataTables examples, visit the <a href="tables_dynamic.html" class="alert-link">Dynamic Tables</a> page.
+
+                    <p>Add class <code>bulk_action</code> to table for bulk actions options on row select</p>
+
+                    <div class="table-responsive">
+                      <table class="table table-striped jambo_table bulk_action">
+                        <thead>
+                          <tr class="headings">
+                            <th>
+                              <input type="checkbox" id="check-all" class="flat">
+                            </th>
+                            <th class="column-title">Invoice </th>
+                            <th class="column-title">Invoice Date </th>
+                            <th class="column-title">Order </th>
+                            <th class="column-title">Bill to Name </th>
+                            <th class="column-title">Status </th>
+                            <th class="column-title">Amount </th>
+                            <th class="column-title no-link last"><span class="nobr">Action</span>
+                            </th>
+                            <th class="bulk-actions" colspan="7">
+                              <a class="antoo" style="color:#fff; font-weight:500;">Bulk Actions ( <span class="action-cnt"> </span> ) <i class="fa fa-chevron-down"></i></a>
+                            </th>
+                          </tr>
+                        </thead>
+
+                        <tbody>
+                          <tr class="even pointer">
+                            <td class="a-center ">
+                              <input type="checkbox" class="flat" name="table_records">
+                            </td>
+                            <td class=" ">121000040</td>
+                            <td class=" ">May 23, 2014 11:47:56 PM </td>
+                            <td class=" ">121000210 <i class="success fa fa-long-arrow-up"></i></td>
+                            <td class=" ">John Blank L</td>
+                            <td class=" ">Paid</td>
+                            <td class="a-right a-right ">$7.45</td>
+                            <td class=" last"><a href="#">View</a>
+                            </td>
+                          </tr>
+                          <tr class="odd pointer">
+                            <td class="a-center ">
+                              <input type="checkbox" class="flat" name="table_records">
+                            </td>
+                            <td class=" ">121000039</td>
+                            <td class=" ">May 23, 2014 11:30:12 PM</td>
+                            <td class=" ">121000208 <i class="success fa fa-long-arrow-up"></i>
+                            </td>
+                            <td class=" ">John Blank L</td>
+                            <td class=" ">Paid</td>
+                            <td class="a-right a-right ">$741.20</td>
+                            <td class=" last"><a href="#">View</a>
+                            </td>
+                          </tr>
+                          <tr class="even pointer">
+                            <td class="a-center ">
+                              <input type="checkbox" class="flat" name="table_records">
+                            </td>
+                            <td class=" ">121000038</td>
+                            <td class=" ">May 24, 2014 10:55:33 PM</td>
+                            <td class=" ">121000203 <i class="success fa fa-long-arrow-up"></i>
+                            </td>
+                            <td class=" ">Mike Smith</td>
+                            <td class=" ">Paid</td>
+                            <td class="a-right a-right ">$432.26</td>
+                            <td class=" last"><a href="#">View</a>
+                            </td>
+                          </tr>
+                          <tr class="odd pointer">
+                            <td class="a-center ">
+                              <input type="checkbox" class="flat" name="table_records">
+                            </td>
+                            <td class=" ">121000037</td>
+                            <td class=" ">May 24, 2014 10:52:44 PM</td>
+                            <td class=" ">121000204</td>
+                            <td class=" ">Mike Smith</td>
+                            <td class=" ">Paid</td>
+                            <td class="a-right a-right ">$333.21</td>
+                            <td class=" last"><a href="#">View</a>
+                            </td>
+                          </tr>
+                          <tr class="even pointer">
+                            <td class="a-center ">
+                              <input type="checkbox" class="flat" name="table_records">
+                            </td>
+                            <td class=" ">121000040</td>
+                            <td class=" ">May 24, 2014 11:47:56 PM </td>
+                            <td class=" ">121000210</td>
+                            <td class=" ">John Blank L</td>
+                            <td class=" ">Paid</td>
+                            <td class="a-right a-right ">$7.45</td>
+                            <td class=" last"><a href="#">View</a>
+                            </td>
+                          </tr>
+                          <tr class="odd pointer">
+                            <td class="a-center ">
+                              <input type="checkbox" class="flat" name="table_records">
+                            </td>
+                            <td class=" ">121000039</td>
+                            <td class=" ">May 26, 2014 11:30:12 PM</td>
+                            <td class=" ">121000208 <i class="error fa fa-long-arrow-down"></i>
+                            </td>
+                            <td class=" ">John Blank L</td>
+                            <td class=" ">Paid</td>
+                            <td class="a-right a-right ">$741.20</td>
+                            <td class=" last"><a href="#">View</a>
+                            </td>
+                          </tr>
+                          <tr class="even pointer">
+                            <td class="a-center ">
+                              <input type="checkbox" class="flat" name="table_records">
+                            </td>
+                            <td class=" ">121000038</td>
+                            <td class=" ">May 26, 2014 10:55:33 PM</td>
+                            <td class=" ">121000203</td>
+                            <td class=" ">Mike Smith</td>
+                            <td class=" ">Paid</td>
+                            <td class="a-right a-right ">$432.26</td>
+                            <td class=" last"><a href="#">View</a>
+                            </td>
+                          </tr>
+                          <tr class="odd pointer">
+                            <td class="a-center ">
+                              <input type="checkbox" class="flat" name="table_records">
+                            </td>
+                            <td class=" ">121000037</td>
+                            <td class=" ">May 26, 2014 10:52:44 PM</td>
+                            <td class=" ">121000204</td>
+                            <td class=" ">Mike Smith</td>
+                            <td class=" ">Paid</td>
+                            <td class="a-right a-right ">$333.21</td>
+                            <td class=" last"><a href="#">View</a>
+                            </td>
+                          </tr>
+
+                          <tr class="even pointer">
+                            <td class="a-center ">
+                              <input type="checkbox" class="flat" name="table_records">
+                            </td>
+                            <td class=" ">121000040</td>
+                            <td class=" ">May 27, 2014 11:47:56 PM </td>
+                            <td class=" ">121000210</td>
+                            <td class=" ">John Blank L</td>
+                            <td class=" ">Paid</td>
+                            <td class="a-right a-right ">$7.45</td>
+                            <td class=" last"><a href="#">View</a>
+                            </td>
+                          </tr>
+                          <tr class="odd pointer">
+                            <td class="a-center ">
+                              <input type="checkbox" class="flat" name="table_records">
+                            </td>
+                            <td class=" ">121000039</td>
+                            <td class=" ">May 28, 2014 11:30:12 PM</td>
+                            <td class=" ">121000208</td>
+                            <td class=" ">John Blank L</td>
+                            <td class=" ">Paid</td>
+                            <td class="a-right a-right ">$741.20</td>
+                            <td class=" last"><a href="#">View</a>
+                            </td>
+                          </tr>
+                        </tbody>
+                      </table>
                     </div>
-
-                    <table id="advancedDataTable" class="table table-striped table-hover" style="width:100%">
-                      <thead class="table-dark">
-                        <tr>
-                          <th>Employee ID</th>
-                          <th>Name</th>
-                          <th>Department</th>
-                          <th>Position</th>
-                          <th>Start Date</th>
-                          <th>Salary</th>
-                          <th>Actions</th>
-                        </tr>
-                      </thead>
-                      <tbody>
-                        <tr>
-                          <td>EMP-001</td>
-                          <td>Alexander Johnson</td>
-                          <td>Engineering</td>
-                          <td>Senior Developer</td>
-                          <td>2030-01-15</td>
-                          <td>$85,000</td>
-                          <td>
-                            <div class="btn-group" role="group">
-                              <button type="button" class="btn btn-sm btn-outline-primary" title="View">
-                                <i class="fas fa-eye"></i>
-                              </button>
-                              <button type="button" class="btn btn-sm btn-outline-secondary" title="Edit">
-                                <i class="bi bi-pencil-square"></i>
-                              </button>
-                            </div>
-                          </td>
-                        </tr>
-                        <tr>
-                          <td>EMP-002</td>
-                          <td>Sarah Williams</td>
-                          <td>Marketing</td>
-                          <td>Marketing Manager</td>
-                          <td>2029-08-22</td>
-                          <td>$72,000</td>
-                          <td>
-                            <div class="btn-group" role="group">
-                              <button type="button" class="btn btn-sm btn-outline-primary" title="View">
-                                <i class="fas fa-eye"></i>
-                              </button>
-                              <button type="button" class="btn btn-sm btn-outline-secondary" title="Edit">
-                                <i class="bi bi-pencil-square"></i>
-                              </button>
-                            </div>
-                          </td>
-                        </tr>
-                        <tr>
-                          <td>EMP-003</td>
-                          <td>Michael Brown</td>
-                          <td>Sales</td>
-                          <td>Sales Representative</td>
-                          <td>2031-03-10</td>
-                          <td>$58,000</td>
-                          <td>
-                            <div class="btn-group" role="group">
-                              <button type="button" class="btn btn-sm btn-outline-primary" title="View">
-                                <i class="fas fa-eye"></i>
-                              </button>
-                              <button type="button" class="btn btn-sm btn-outline-secondary" title="Edit">
-                                <i class="bi bi-pencil-square"></i>
-                              </button>
-                            </div>
-                          </td>
-                        </tr>
-                        <tr>
-                          <td>EMP-004</td>
-                          <td>Emily Davis</td>
-                          <td>HR</td>
-                          <td>HR Specialist</td>
-                          <td>2030-11-05</td>
-                          <td>$65,000</td>
-                          <td>
-                            <div class="btn-group" role="group">
-                              <button type="button" class="btn btn-sm btn-outline-primary" title="View">
-                                <i class="fas fa-eye"></i>
-                              </button>
-                              <button type="button" class="btn btn-sm btn-outline-secondary" title="Edit">
-                                <i class="bi bi-pencil-square"></i>
-                              </button>
-                            </div>
-                          </td>
-                        </tr>
-                        <tr>
-                          <td>EMP-005</td>
-                          <td>James Wilson</td>
-                          <td>Engineering</td>
-                          <td>DevOps Engineer</td>
-                          <td>2031-07-18</td>
-                          <td>$78,000</td>
-                          <td>
-                            <div class="btn-group" role="group">
-                              <button type="button" class="btn btn-sm btn-outline-primary" title="View">
-                                <i class="fas fa-eye"></i>
-                              </button>
-                              <button type="button" class="btn btn-sm btn-outline-secondary" title="Edit">
-                                <i class="bi bi-pencil-square"></i>
-                              </button>
-                            </div>
-                          </td>
-                        </tr>
-                        <tr>
-                          <td>EMP-006</td>
-                          <td>Lisa Anderson</td>
-                          <td>Design</td>
-                          <td>UI/UX Designer</td>
-                          <td>2030-04-12</td>
-                          <td>$70,000</td>
-                          <td>
-                            <div class="btn-group" role="group">
-                              <button type="button" class="btn btn-sm btn-outline-primary" title="View">
-                                <i class="fas fa-eye"></i>
-                              </button>
-                              <button type="button" class="btn btn-sm btn-outline-secondary" title="Edit">
-                                <i class="bi bi-pencil-square"></i>
-                              </button>
-                            </div>
-                          </td>
-                        </tr>
-                        <tr>
-                          <td>EMP-007</td>
-                          <td>David Garcia</td>
-                          <td>Finance</td>
-                          <td>Financial Analyst</td>
-                          <td>2029-12-08</td>
-                          <td>$68,000</td>
-                          <td>
-                            <div class="btn-group" role="group">
-                              <button type="button" class="btn btn-sm btn-outline-primary" title="View">
-                                <i class="fas fa-eye"></i>
-                              </button>
-                              <button type="button" class="btn btn-sm btn-outline-secondary" title="Edit">
-                                <i class="bi bi-pencil-square"></i>
-                              </button>
-                            </div>
-                          </td>
-                        </tr>
-                        <tr>
-                          <td>EMP-008</td>
-                          <td>Jennifer Martinez</td>
-                          <td>Marketing</td>
-                          <td>Content Specialist</td>
-                          <td>2030-09-14</td>
-                          <td>$55,000</td>
-                          <td>
-                            <div class="btn-group" role="group">
-                              <button type="button" class="btn btn-sm btn-outline-primary" title="View">
-                                <i class="fas fa-eye"></i>
-                              </button>
-                              <button type="button" class="btn btn-sm btn-outline-secondary" title="Edit">
-                                <i class="bi bi-pencil-square"></i>
-                              </button>
-                            </div>
-                          </td>
-                        </tr>
-                        <tr>
-                          <td>EMP-009</td>
-                          <td>Christopher Taylor</td>
-                          <td>IT Support</td>
-                          <td>System Administrator</td>
-                          <td>2031-01-20</td>
-                          <td>$62,000</td>
-                          <td>
-                            <div class="btn-group" role="group">
-                              <button type="button" class="btn btn-sm btn-outline-primary" title="View">
-                                <i class="fas fa-eye"></i>
-                              </button>
-                              <button type="button" class="btn btn-sm btn-outline-secondary" title="Edit">
-                                <i class="bi bi-pencil-square"></i>
-                              </button>
-                            </div>
-                          </td>
-                        </tr>
-                        <tr>
-                          <td>EMP-010</td>
-                          <td>Amanda Thompson</td>
-                          <td>Operations</td>
-                          <td>Operations Manager</td>
-                          <td>2030-06-03</td>
-                          <td>$75,000</td>
-                          <td>
-                            <div class="btn-group" role="group">
-                              <button type="button" class="btn btn-sm btn-outline-primary" title="View">
-                                <i class="fas fa-eye"></i>
-                              </button>
-                              <button type="button" class="btn btn-sm btn-outline-secondary" title="Edit">
-                                <i class="bi bi-pencil-square"></i>
-                              </button>
-                            </div>
-                          </td>
-                        </tr>
-                        <tr>
-                          <td>EMP-011</td>
-                          <td>Robert Lee</td>
-                          <td>Engineering</td>
-                          <td>Full Stack Developer</td>
-                          <td>2031-05-17</td>
-                          <td>$82,000</td>
-                          <td>
-                            <div class="btn-group" role="group">
-                              <button type="button" class="btn btn-sm btn-outline-primary" title="View">
-                                <i class="fas fa-eye"></i>
-                              </button>
-                              <button type="button" class="btn btn-sm btn-outline-secondary" title="Edit">
-                                <i class="bi bi-pencil-square"></i>
-                              </button>
-                            </div>
-                          </td>
-                        </tr>
-                        <tr>
-                          <td>EMP-012</td>
-                          <td>Michelle White</td>
-                          <td>Legal</td>
-                          <td>Legal Counsel</td>
-                          <td>2030-02-28</td>
-                          <td>$95,000</td>
-                          <td>
-                            <div class="btn-group" role="group">
-                              <button type="button" class="btn btn-sm btn-outline-primary" title="View">
-                                <i class="fas fa-eye"></i>
-                              </button>
-                              <button type="button" class="btn btn-sm btn-outline-secondary" title="Edit">
-                                <i class="bi bi-pencil-square"></i>
-                              </button>
-                            </div>
-                          </td>
-                        </tr>
-                        <tr>
-                          <td>EMP-013</td>
-                          <td>Kevin Johnson</td>
-                          <td>Sales</td>
-                          <td>Sales Manager</td>
-                          <td>2029-10-11</td>
-                          <td>$73,000</td>
-                          <td>
-                            <div class="btn-group" role="group">
-                              <button type="button" class="btn btn-sm btn-outline-primary" title="View">
-                                <i class="fas fa-eye"></i>
-                              </button>
-                              <button type="button" class="btn btn-sm btn-outline-secondary" title="Edit">
-                                <i class="bi bi-pencil-square"></i>
-                              </button>
-                            </div>
-                          </td>
-                        </tr>
-                        <tr>
-                          <td>EMP-014</td>
-                          <td>Rachel Chen</td>
-                          <td>Design</td>
-                          <td>Graphic Designer</td>
-                          <td>2031-08-25</td>
-                          <td>$63,000</td>
-                          <td>
-                            <div class="btn-group" role="group">
-                              <button type="button" class="btn btn-sm btn-outline-primary" title="View">
-                                <i class="fas fa-eye"></i>
-                              </button>
-                              <button type="button" class="btn btn-sm btn-outline-secondary" title="Edit">
-                                <i class="bi bi-pencil-square"></i>
-                              </button>
-                            </div>
-                          </td>
-                        </tr>
-                        <tr>
-                          <td>EMP-015</td>
-                          <td>Mark Rodriguez</td>
-                          <td>Engineering</td>
-                          <td>Data Engineer</td>
-                          <td>2030-12-09</td>
-                          <td>$88,000</td>
-                          <td>
-                            <div class="btn-group" role="group">
-                              <button type="button" class="btn btn-sm btn-outline-primary" title="View">
-                                <i class="fas fa-eye"></i>
-                              </button>
-                              <button type="button" class="btn btn-sm btn-outline-secondary" title="Edit">
-                                <i class="bi bi-pencil-square"></i>
-                              </button>
-                            </div>
-                          </td>
-                        </tr>
-                        <tr>
-                          <td>EMP-016</td>
-                          <td>Nicole Wilson</td>
-                          <td>HR</td>
-                          <td>Talent Acquisition</td>
-                          <td>2031-04-07</td>
-                          <td>$67,000</td>
-                          <td>
-                            <div class="btn-group" role="group">
-                              <button type="button" class="btn btn-sm btn-outline-primary" title="View">
-                                <i class="fas fa-eye"></i>
-                              </button>
-                              <button type="button" class="btn btn-sm btn-outline-secondary" title="Edit">
-                                <i class="bi bi-pencil-square"></i>
-                              </button>
-                            </div>
-                          </td>
-                        </tr>
-                        <tr>
-                          <td>EMP-017</td>
-                          <td>Steven Clark</td>
-                          <td>Finance</td>
-                          <td>Controller</td>
-                          <td>2029-07-16</td>
-                          <td>$89,000</td>
-                          <td>
-                            <div class="btn-group" role="group">
-                              <button type="button" class="btn btn-sm btn-outline-primary" title="View">
-                                <i class="fas fa-eye"></i>
-                              </button>
-                              <button type="button" class="btn btn-sm btn-outline-secondary" title="Edit">
-                                <i class="bi bi-pencil-square"></i>
-                              </button>
-                            </div>
-                          </td>
-                        </tr>
-                        <tr>
-                          <td>EMP-018</td>
-                          <td>Ashley Turner</td>
-                          <td>Marketing</td>
-                          <td>Social Media Manager</td>
-                          <td>2030-03-23</td>
-                          <td>$58,000</td>
-                          <td>
-                            <div class="btn-group" role="group">
-                              <button type="button" class="btn btn-sm btn-outline-primary" title="View">
-                                <i class="fas fa-eye"></i>
-                              </button>
-                              <button type="button" class="btn btn-sm btn-outline-secondary" title="Edit">
-                                <i class="bi bi-pencil-square"></i>
-                              </button>
-                            </div>
-                          </td>
-                        </tr>
-                        <tr>
-                          <td>EMP-019</td>
-                          <td>Brian Harris</td>
-                          <td>IT Support</td>
-                          <td>Network Engineer</td>
-                          <td>2031-11-12</td>
-                          <td>$71,000</td>
-                          <td>
-                            <div class="btn-group" role="group">
-                              <button type="button" class="btn btn-sm btn-outline-primary" title="View">
-                                <i class="fas fa-eye"></i>
-                              </button>
-                              <button type="button" class="btn btn-sm btn-outline-secondary" title="Edit">
-                                <i class="bi bi-pencil-square"></i>
-                              </button>
-                            </div>
-                          </td>
-                        </tr>
-                        <tr>
-                          <td>EMP-020</td>
-                          <td>Jessica Miller</td>
-                          <td>Operations</td>
-                          <td>Quality Assurance</td>
-                          <td>2030-08-01</td>
-                          <td>$64,000</td>
-                          <td>
-                            <div class="btn-group" role="group">
-                              <button type="button" class="btn btn-sm btn-outline-primary" title="View">
-                                <i class="fas fa-eye"></i>
-                              </button>
-                              <button type="button" class="btn btn-sm btn-outline-secondary" title="Edit">
-                                <i class="bi bi-pencil-square"></i>
-                              </button>
-                            </div>
-                          </td>
-                        </tr>
-                        <tr>
-                          <td>EMP-021</td>
-                          <td>Patrick Moore</td>
-                          <td>Engineering</td>
-                          <td>Software Architect</td>
-                          <td>2029-05-30</td>
-                          <td>$105,000</td>
-                          <td>
-                            <div class="btn-group" role="group">
-                              <button type="button" class="btn btn-sm btn-outline-primary" title="View">
-                                <i class="fas fa-eye"></i>
-                              </button>
-                              <button type="button" class="btn btn-sm btn-outline-secondary" title="Edit">
-                                <i class="bi bi-pencil-square"></i>
-                              </button>
-                            </div>
-                          </td>
-                        </tr>
-                        <tr>
-                          <td>EMP-022</td>
-                          <td>Samantha Adams</td>
-                          <td>Design</td>
-                          <td>Creative Director</td>
-                          <td>2030-10-18</td>
-                          <td>$92,000</td>
-                          <td>
-                            <div class="btn-group" role="group">
-                              <button type="button" class="btn btn-sm btn-outline-primary" title="View">
-                                <i class="fas fa-eye"></i>
-                              </button>
-                              <button type="button" class="btn btn-sm btn-outline-secondary" title="Edit">
-                                <i class="bi bi-pencil-square"></i>
-                              </button>
-                            </div>
-                          </td>
-                        </tr>
-                        <tr>
-                          <td>EMP-023</td>
-                          <td>Daniel Jackson</td>
-                          <td>Sales</td>
-                          <td>Business Development</td>
-                          <td>2031-02-14</td>
-                          <td>$69,000</td>
-                          <td>
-                            <div class="btn-group" role="group">
-                              <button type="button" class="btn btn-sm btn-outline-primary" title="View">
-                                <i class="fas fa-eye"></i>
-                              </button>
-                              <button type="button" class="btn btn-sm btn-outline-secondary" title="Edit">
-                                <i class="bi bi-pencil-square"></i>
-                              </button>
-                            </div>
-                          </td>
-                        </tr>
-                        <tr>
-                          <td>EMP-024</td>
-                          <td>Lauren Scott</td>
-                          <td>HR</td>
-                          <td>Benefits Coordinator</td>
-                          <td>2030-01-26</td>
-                          <td>$59,000</td>
-                          <td>
-                            <div class="btn-group" role="group">
-                              <button type="button" class="btn btn-sm btn-outline-primary" title="View">
-                                <i class="fas fa-eye"></i>
-                              </button>
-                              <button type="button" class="btn btn-sm btn-outline-secondary" title="Edit">
-                                <i class="bi bi-pencil-square"></i>
-                              </button>
-                            </div>
-                          </td>
-                        </tr>
-                        <tr>
-                          <td>EMP-025</td>
-                          <td>Anthony Green</td>
-                          <td>Finance</td>
-                          <td>Senior Accountant</td>
-                          <td>2031-09-08</td>
-                          <td>$74,000</td>
-                          <td>
-                            <div class="btn-group" role="group">
-                              <button type="button" class="btn btn-sm btn-outline-primary" title="View">
-                                <i class="fas fa-eye"></i>
-                              </button>
-                              <button type="button" class="btn btn-sm btn-outline-secondary" title="Edit">
-                                <i class="bi bi-pencil-square"></i>
-                              </button>
-                            </div>
-                          </td>
-                        </tr>
-
-                      </tbody>
-                    </table>
+							
+						
                   </div>
                 </div>
               </div>
@@ -916,7 +724,7 @@
 
         <!-- footer content -->
         <footer>
-          <div class="float-end">
+          <div class="pull-right">
             Gentelella - Bootstrap Admin Template by <a href="https://colorlib.com">Colorlib</a>
           </div>
           <div class="clearfix"></div>
@@ -925,7 +733,18 @@
       </div>
     </div>
 
-    <!-- Vite Entry Point -->
-    <script type="module" src="/src/main-minimal.js"></script>
+    <!-- jQuery -->
+    <script src="../vendors/jquery/dist/jquery.min.js"></script>
+    <!-- Bootstrap -->
+    <script src="../vendors/bootstrap/dist/js/bootstrap.min.js"></script>
+    <!-- FastClick -->
+    <script src="../vendors/fastclick/lib/fastclick.js"></script>
+    <!-- NProgress -->
+    <script src="../vendors/nprogress/nprogress.js"></script>
+    <!-- iCheck -->
+    <script src="../vendors/iCheck/icheck.min.js"></script>
+
+    <!-- Custom Theme Scripts -->
+    <script src="../build/js/custom.min.js"></script>
   </body>
-</html> 
+</html>
