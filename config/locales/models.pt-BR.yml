@@ -12,6 +12,8 @@
         id: "Codigo"
         email: "E-mail"
         created_at: "Criado em"
+        passowrd: "Senha"
+        confirmation_password: "Confirmação de Senha"
         updated_at: "Atualizado em"
       profile:
         id: "Codigo"

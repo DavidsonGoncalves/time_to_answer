@@ -13,6 +13,7 @@ namespace :dev do
       show_spinner("Criando BD...") {%x(rails db:create)}
       show_spinner("Migrando BD...") {%x(rails db:migrate)}
       Rake::Task["dev:add_default_admin"].invoke
+      Rake::Task["dev:add_extra_admins"].invoke
       Rake::Task["dev:add_default_user"].invoke
     else
       puts DEV_ENV_ONLY
@@ -28,6 +29,24 @@ namespace :dev do
           password: DEFAULT_PASSOWRD,
           password_confirmation: DEFAULT_PASSOWRD
         )
+      end
+    else
+      puts DEV_ENV_ONLY
+    end
+  end
+
+
+  desc "Add extra admin users"
+  task :add_extra_admins, :environment do
+    if Rails.env.development?
+      show_spinner("Adicionando usuario extra administrador...") do
+        10.times do |i| 
+        Admin.create!(
+          email: Faker::Internet.email,
+          password: DEFAULT_PASSOWRD,
+          password_confirmation: DEFAULT_PASSOWRD
+        )
+        end
       end
     else
       puts DEV_ENV_ONLY

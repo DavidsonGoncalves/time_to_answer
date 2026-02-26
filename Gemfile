@@ -45,7 +45,7 @@ gem "nokogiri", "1.10.10"
 gem "loofah", "2.19.1"
 gem "rails-html-sanitizer", "1.4.3"
 gem 'tty-spinner'
-
+gem 'faker'
 
 group :development, :test do
   # Call 'byebug' anywhere in the code to stop execution and get a debugger console
